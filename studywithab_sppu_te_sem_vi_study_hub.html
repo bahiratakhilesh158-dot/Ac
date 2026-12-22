@@ -1,0 +1,1751 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>studywithAB — SPPU TE Computer Engineering Sem VI Hub (2024 Pattern)</title>
+  <meta name="description" content="studywithAB: Modern, engaging student study hub exclusively for SPPU Third Year Computer Engineering Semester VI (2024 Pattern, NEP-2020, AY 2026-27)." />
+  <!-- Matching SVG Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%23312e81'/%3E%3Cstop offset='50%25' stop-color='%234f46e5'/%3E%3Cstop offset='100%25' stop-color='%2306b6d4'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Cpath d='M12 24l20-9 20 9-20 9-20-9z' fill='%23fff'/%3E%3Cpath d='M50 25v11' stroke='%2322d3ee' stroke-width='2.5' stroke-linecap='round'/%3E%3Ccircle cx='50' cy='37' r='2.5' fill='%2322d3ee'/%3E%3Cpath d='M16 40c5-3 11-3 16 1 5-4 11-4 16-1v11c-5-3-11-3-16 1-5-4-11-4-16-1V40z' fill='%23fff' opacity='.95'/%3E%3Cpath d='M48 11l1.8 4.2L54 17l-4.2 1.8L48 23l-1.8-4.2L42 17l4.2-1.8L48 11z' fill='%23facc15'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: ['attribute', '[data-theme="dark"]'],
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Inter', 'system-ui', 'sans-serif'] },
+          colors: {
+            brand: { indigo: '#4f46e5', dark: '#312e81', cyan: '#06b6d4' }
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    :root {
+      --bg: #f4f6fb;
+      --surface: #ffffff;
+      --surface-2: #f1f5f9;
+      --border: #e2e8f0;
+      --text: #0f172a;
+      --text-muted: #475569;
+      --text-soft: #64748b;
+      --accent: #4f46e5;
+      --cyan: #06b6d4;
+      --accent-bg: #eef2ff;
+      --accent-border: #c7d2fe;
+      --yt-bg: #fef2f2;
+      --yt-text: #dc2626;
+      --yt-border: #fecaca;
+      --ppt-bg: #fff7ed;
+      --ppt-text: #ea580c;
+      --ppt-border: #fed7aa;
+      --sl-bg: #ecfeff;
+      --sl-text: #0891b2;
+      --sl-border: #a5f3fc;
+      --ok-bg: #f0fdf4;
+      --ok-text: #16a34a;
+      --ok-border: #bbf7d0;
+    }
+    [data-theme="dark"] {
+      --bg: #0b1120;
+      --surface: #111827;
+      --surface-2: #1e293b;
+      --border: #263244;
+      --text: #f1f5f9;
+      --text-muted: #cbd5e1;
+      --text-soft: #94a3b8;
+      --accent: #818cf8;
+      --cyan: #22d3ee;
+      --accent-bg: rgba(99, 102, 241, 0.16);
+      --accent-border: rgba(129, 140, 248, 0.35);
+      --yt-bg: rgba(239, 68, 68, 0.15);
+      --yt-text: #fca5a5;
+      --yt-border: rgba(248, 113, 113, 0.3);
+      --ppt-bg: rgba(249, 115, 22, 0.15);
+      --ppt-text: #fdba74;
+      --ppt-border: rgba(251, 146, 60, 0.3);
+      --sl-bg: rgba(6, 182, 212, 0.15);
+      --sl-text: #67e8f9;
+      --sl-border: rgba(34, 211, 238, 0.3);
+      --ok-bg: rgba(34, 197, 94, 0.14);
+      --ok-text: #4ade80;
+      --ok-border: rgba(74, 222, 128, 0.3);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    .brand-ab {
+      background: linear-gradient(135deg, #4f46e5, #06b6d4);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      font-weight: 800;
+    }
+    .theme-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      box-shadow: 0 2px 10px rgba(15, 23, 42, 0.04);
+    }
+    .res-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 4px 8px;
+      border-radius: 7px;
+      border: 1px solid transparent;
+      text-decoration: none;
+      white-space: nowrap;
+      transition: transform 0.12s ease, opacity 0.15s ease;
+    }
+    .res-btn:hover { transform: translateY(-1px); opacity: 0.92; }
+    .res-yt { background: var(--yt-bg); color: var(--yt-text); border-color: var(--yt-border); }
+    .res-ppt { background: var(--ppt-bg); color: var(--ppt-text); border-color: var(--ppt-border); }
+    .res-sl { background: var(--sl-bg); color: var(--sl-text); border-color: var(--sl-border); }
+    .topic-done { text-decoration: line-through; color: var(--text-soft); }
+    .sidebar-drawer {
+      transition: transform 0.22s ease;
+    }
+    #confettiCanvas {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 100;
+    }
+    /* Custom scrollbar */
+    ::-webkit-scrollbar { width: 7px; height: 7px; }
+    ::-webkit-scrollbar-track { background: transparent; }
+    ::-webkit-scrollbar-thumb { background: rgba(100,116,139,0.3); border-radius: 99px; }
+    ::-webkit-scrollbar-thumb:hover { background: rgba(100,116,139,0.5); }
+    @media print {
+      .no-print { display: none !important; }
+      body { background: #fff !important; color: #000 !important; }
+    }
+  </style>
+</head>
+<body>
+  <!-- Confetti Overlay Canvas -->
+  <canvas id="confettiCanvas"></canvas>
+
+  <!-- Toast / Non-blocking Message Container (Never use alert/confirm) -->
+  <div id="toastContainer" class="fixed bottom-5 right-5 z-[90] flex flex-col gap-2 max-w-sm w-full pointer-events-none px-4 sm:px-0"></div>
+
+  <!-- Custom Confirm Modal -->
+  <div id="confirmModal" class="fixed inset-0 z-[95] hidden items-center justify-center bg-slate-900/50 backdrop-blur-sm p-4">
+    <div class="theme-card w-full max-w-sm p-5 shadow-2xl">
+      <h3 id="confirmTitle" class="text-base font-bold m-0 mb-2">Confirm Action</h3>
+      <p id="confirmMsg" class="text-sm mb-4" style="color: var(--text-muted);"></p>
+      <div class="flex justify-end gap-2">
+        <button id="confirmCancel" class="px-3.5 py-2 rounded-lg text-xs font-semibold border cursor-pointer" style="border-color: var(--border); background: var(--surface-2); color: var(--text);">Cancel</button>
+        <button id="confirmOk" class="px-3.5 py-2 rounded-lg text-xs font-semibold text-white bg-rose-600 hover:bg-rose-700 cursor-pointer">Confirm</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- App Root -->
+  <div id="appRoot"></div>
+
+  <script>
+    // =========================================================================
+    // BRANDING & INLINE SVG LOGO MARK (studywithAB)
+    // =========================================================================
+    function getLogoSVG(size = 40) {
+      return `
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="${size}" height="${size}" class="shrink-0 drop-shadow-sm" aria-label="studywithAB logo">
+          <defs>
+            <linearGradient id="swabGrad" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#312e81"/>
+              <stop offset="50%" stop-color="#4f46e5"/>
+              <stop offset="100%" stop-color="#06b6d4"/>
+            </linearGradient>
+          </defs>
+          <rect width="64" height="64" rx="16" fill="url(#swabGrad)"/>
+          <!-- Floating white graduation cap (mortarboard) -->
+          <path d="M12 24l20-9 20 9-20 9-20-9z" fill="#ffffff"/>
+          <path d="M21 29.5v5.5c0 2.5 5 4.5 11 4.5s11-2 11-4.5v-5.5L32 34.5 21 29.5z" fill="#ffffff" opacity="0.9"/>
+          <!-- Cyan tassel -->
+          <path d="M50 25v11" stroke="#22d3ee" stroke-width="2.5" stroke-linecap="round"/>
+          <circle cx="50" cy="37.5" r="2.6" fill="#22d3ee"/>
+          <!-- Crisp white open book -->
+          <path d="M15 41c5.5-2.8 11.5-2.8 17 1.2 5.5-4 11.5-4 17-1.2v11.5c-5.5-2.8-11.5-2.8-17 1.2-5.5-4-11.5-4-17-1.2V41z" fill="#ffffff" opacity="0.96"/>
+          <path d="M32 42.2v11.5" stroke="#4f46e5" stroke-width="1.6" stroke-linecap="round" opacity="0.5"/>
+          <!-- Yellow-gold knowledge sparkle -->
+          <path d="M48 10l1.9 4.3L54 16.2l-4.1 1.9L48 22.4l-1.9-4.3L42 16.2l4.1-1.9L48 10z" fill="#facc15"/>
+        </svg>
+      `;
+    }
+
+    function getBrandWordmark(sizeClass = "text-lg", light = false) {
+      if (light) {
+        return `<span class="${sizeClass} tracking-tight text-white"><span class="font-bold">study</span><span class="font-normal opacity-90">with</span><span class="font-black text-cyan-300">AB</span></span>`;
+      }
+      return `<span class="${sizeClass} tracking-tight"><span class="font-bold">study</span><span class="font-normal" style="color:var(--text-muted)">with</span><span class="brand-ab">AB</span></span>`;
+    }
+
+    // =========================================================================
+    // SPPU TE COMPUTER ENGINEERING — SEMESTER VI ONLY (2024 PATTERN, AY 2026-27)
+    // =========================================================================
+    const STUDY_TIPS = [
+      "SPPU ESE Tip: Each unit carries exactly 14 marks—mastering 3 core concepts per unit secures strong scores.",
+      "Active Recall: After watching a YT lecture, close the video and sketch the algorithm flowchart from memory.",
+      "CCE Strategy: Case studies are internal (12 marks for Units 3 & 4) and excluded from the End-Semester Exam.",
+      "Lab Viva Tip: Always keep a clean dry-run example ready for PCA, K-Means, COCOMO, and RSA practicals.",
+      "Pomodoro Power: Complete one 25-minute focus session in Tools to earn +15 XP and keep your streak alive!"
+    ];
+
+    const RANKS = [
+      { min: 0,    label: "Fresh Starter",  icon: "🌱", color: "bg-slate-100 text-slate-700 border-slate-300" },
+      { min: 60,   label: "Code Explorer",  icon: "🧭", color: "bg-sky-100 text-sky-800 border-sky-300" },
+      { min: 180,  label: "Lab Runner",     icon: "⚡", color: "bg-indigo-100 text-indigo-800 border-indigo-300" },
+      { min: 350,  label: "Unit Crusher",   icon: "🔥", color: "bg-amber-100 text-amber-800 border-amber-300" },
+      { min: 600,  label: "Exam Pro",       icon: "🏆", color: "bg-emerald-100 text-emerald-800 border-emerald-300" },
+      { min: 950,  label: "Sem VI Legend",  icon: "👑", color: "bg-purple-100 text-purple-800 border-purple-300" }
+    ];
+
+    function getRank(xp) {
+      let current = RANKS[0];
+      for (const r of RANKS) {
+        if (xp >= r.min) current = r;
+      }
+      return current;
+    }
+
+    const CURRICULUM = [
+      {
+        id: "ml", code: "PCC351COM", name: "Machine Learning", shortName: "Machine Learning",
+        category: "Core Theory (PCC)", group: "core", kind: "theory",
+        credits: 4, marks: 100, exam: "CCE: 30 | ESE: 70", searchTag: "Machine Learning",
+        playlists: [
+          { title: "Machine Learning Complete Playlist", channel: "Gate Smashers", url: "https://www.youtube.com/playlist?list=PLxCzCOWd7aiEXg5BV10k9THtjnS48yI-T" },
+          { title: "Machine Learning Quick Revision", channel: "5 Minutes Engineering", url: "https://www.youtube.com/playlist?list=PLYwpaL_SFmcBhOEPwf5cFwqo5B-cP9G4P" }
+        ],
+        units: [
+          { num: 1, title: "Fundamentals of Machine Learning", hours: "12 Hrs", topics: [
+            "Fundamentals of ML & Scope", "AI vs ML vs Data Science", "Types of Learning (Supervised, Unsupervised, Semi, RL)",
+            "Models of ML (Geometric, Probabilistic, Logical, Parametric)", "Feature Engineering", "Principal Component Analysis (PCA)", "Linear Discriminant Analysis (LDA)"
+          ], caseStudy: "Student Performance Prediction & Feature Engineering Analysis" },
+          { num: 2, title: "Supervised Learning — Regression", hours: "12 Hrs", topics: [
+            "Bias-Variance Tradeoff, Overfitting & Underfitting", "Simple & Multiple Linear Regression", "Polynomial Regression",
+            "Decision Tree & Random Forest Regression", "Support Vector Regression (SVR)", "Ridge (L2) & Lasso (L1) Regularization", "Evaluation Metrics: MSE, MAE, RMSE, R²"
+          ], caseStudy: "Comparative Study of Regression Techniques for House Price Prediction" },
+          { num: 3, title: "Supervised Learning — Classification", hours: "12 Hrs", topics: [
+            "Binary & Multiclass Classification; Imbalanced Data", "Confusion Matrix, Accuracy, Precision, Recall, F1-Score",
+            "Multiclass: OvO & OvA Strategies; Macro/Micro/Weighted Avg", "K-Nearest Neighbors (KNN)", "Support Vector Machine (SVM) & Soft Margin SVM", "SVM Kernels: RBF, Polynomial, Sigmoid"
+          ], caseStudy: "Comparative Study of Classification Algorithms for Email Spam Detection" },
+          { num: 4, title: "Unsupervised & Ensemble Learning", hours: "12 Hrs", topics: [
+            "Hierarchical Clustering (Agglomerative & Divisive)", "K-Means Clustering, Elbow & Silhouette Methods",
+            "K-Medoids Clustering", "DBSCAN Density-Based Clustering", "Gaussian Mixture Model (GMM)",
+            "Ensemble Voting (Max, Avg, Weighted)", "Bagging & Random Forest", "AdaBoost, Gradient Boosting & Stacking"
+          ], caseStudy: "Customer Segmentation and Sales Prediction" },
+          { num: 5, title: "Reinforcement Learning", hours: "12 Hrs", topics: [
+            "Introduction & Components of Reinforcement Learning", "Markov Decision Process (MDP)",
+            "Policy, Value Functions & Bellman Equation", "Exploration vs Exploitation & Epsilon-Greedy",
+            "Dynamic Programming in RL", "Q-Learning Algorithm & Update Rule", "RL for Game Playing: Tic-Tac-Toe"
+          ], caseStudy: "Smart Traffic Signal Control using Q-Learning" }
+        ]
+      },
+      {
+        id: "se", code: "PCC352COM", name: "Software Engineering and Modelling", shortName: "SE & Modelling",
+        category: "Core Theory (PCC)", group: "core", kind: "theory",
+        credits: 3, marks: 100, exam: "CCE: 30 | ESE: 70", searchTag: "Software Engineering",
+        playlists: [
+          { title: "Software Engineering Complete Playlist", channel: "Gate Smashers", url: "https://www.youtube.com/playlist?list=PLxCzCOWd7aiEed7SKZBnC6ypFDWYLRvB2" }
+        ],
+        units: [
+          { num: 1, title: "Introduction to Software Engineering", hours: "09 Hrs", topics: [
+            "SDLC & Software Process Framework", "Waterfall, V-Model & Incremental Models",
+            "Spiral, Prototyping & RAD Models", "Agile Development, Extreme Programming (XP), Scrum & Kanban"
+          ], caseStudy: "Online Examination System SDLC Comparison" },
+          { num: 2, title: "Requirements Engineering", hours: "09 Hrs", topics: [
+            "Stakeholders, Elicitation & Use Cases", "Functional vs Non-Functional Requirements & Traceability",
+            "Requirement Validation & Management", "Software Requirements Specification (SRS)"
+          ], caseStudy: "Requirements Engineering & SRS for a College ERP System" },
+          { num: 3, title: "Software Architecture & UML Modelling", hours: "09 Hrs", topics: [
+            "4+1 View Model of Software Architecture", "Layered, Client-Server, Microservices & MVC",
+            "UML Use Case & Class Diagrams", "Sequence, Activity, State Chart, Component & Deployment Diagrams"
+          ], caseStudy: "Complete UML Modelling of a Library Management System" },
+          { num: 4, title: "Project Management & Testing", hours: "09 Hrs", topics: [
+            "Size Estimation: LOC & Function Point (FP)", "COCOMO Estimation Model",
+            "Risk Management & Software Configuration Management (SCM)", "Testing Strategies (Black Box, White Box, Validation, System)", "Debugging, Defect Life Cycle, Manual & Automated Testing"
+          ], caseStudy: "COCOMO Planning for E-Governance Portal & Web App Testing" },
+          { num: 5, title: "Advanced SE Concepts", hours: "09 Hrs", topics: [
+            "DevOps Practices & CI/CD Pipelines", "DevSecOps & Secure Software Development",
+            "Event-Driven, Serverless & Reactive Architectures", "AI in Software Engineering",
+            "Low-Code / No-Code Platforms", "Software Sustainability & Green Computing"
+          ], caseStudy: "Smart City Service Portal using Agile, DevOps & Microservices" }
+        ]
+      },
+      {
+        id: "ml-lab", code: "PCC353COM", name: "Machine Learning Lab", shortName: "ML Lab",
+        category: "Core Lab (PCC)", group: "core", kind: "lab",
+        credits: 2, marks: 75, exam: "TW: 25 | PR: 50", searchTag: "Python scikit-learn",
+        playlists: [
+          { title: "Machine Learning Tutorial Python", channel: "codebasics", url: "https://www.youtube.com/playlist?list=PLeo1K3hjS3uvCeTYTeyfe0-rN5r8zn9rw" }
+        ],
+        labs: [
+          { num: "1", text: "Feature Engineering (missing values, encoding, scaling)" },
+          { num: "2", text: "Dimensionality Reduction using PCA and LDA" },
+          { num: "3", text: "Multiple Linear Regression (MSE, RMSE, R²)" },
+          { num: "4", text: "Polynomial Regression & Bias-Variance Tradeoff" },
+          { num: "5", text: "Ridge (L2) and Lasso (L1) Regularization" },
+          { num: "6", text: "Logistic Regression Classification & Confusion Matrix" },
+          { num: "7", text: "SVM Classifiers (Linear & Nonlinear Kernels)" },
+          { num: "8", text: "K-Means Clustering (Elbow / Silhouette Method)" },
+          { num: "9", text: "DBSCAN Density-Based Clustering" },
+          { num: "10", text: "Ensemble Learning (Random Forest / Boosting)" },
+          { num: "11", text: "Q-Learning Reinforcement Learning (Tic-Tac-Toe / Grid World)" }
+        ]
+      },
+      {
+        id: "se-lab", code: "PCC354COM", name: "Software Engineering Lab", shortName: "SE Lab",
+        category: "Core Lab (PCC)", group: "core", kind: "lab",
+        credits: 1, marks: 50, exam: "TW: 25 | OR: 25", searchTag: "Software Engineering Lab",
+        playlists: [
+          { title: "Software Engineering Complete Playlist", channel: "Gate Smashers", url: "https://www.youtube.com/playlist?list=PLxCzCOWd7aiEed7SKZBnC6ypFDWYLRvB2" }
+        ],
+        labs: [
+          { num: "A1", text: "SDLC Models Comparison & Justification" },
+          { num: "A2", text: "Stakeholders Identification, Questionnaire & Scenarios" },
+          { num: "A3", text: "Agile Scrum/Kanban User Stories & Sprint in Jira" },
+          { num: "A4", text: "IEEE-Format SRS Document" },
+          { num: "A5", text: "Requirements Traceability Matrix (RTM) & Validation" },
+          { num: "A6*", text: "Risk Identification & Mitigation Plan (Mandatory)", badge: "Mandatory" },
+          { num: "A7*", text: "LOC/FP, COCOMO Estimation & Gantt Chart (Mandatory)", badge: "Mandatory" },
+          { num: "B1", text: "UML Use Case, DFD & ER Diagrams" },
+          { num: "B2", text: "UML Structural: Class, Package, Component Diagrams" },
+          { num: "B3", text: "UML Behavioral: Sequence, Activity, State Diagrams" },
+          { num: "B4", text: "4+1 Architectural Design (Layered/Client-Server/Microservices)" },
+          { num: "B5", text: "Black Box & White Box Test Case Design" },
+          { num: "B6*", text: "Manual & Automated Testing with Selenium WebDriver (Mandatory)", badge: "Mandatory" },
+          { num: "B7*", text: "DevOps CI/CD Pipeline using GitHub (Mandatory)", badge: "Mandatory" },
+          { num: "B8*", text: "AI in SE / Low-Code Platform App (Mandatory)", badge: "Mandatory" },
+          { num: "MP", text: "Part C Mini-Project: Full SDLC (Team of 3–4)", badge: "Team 3-4" }
+        ]
+      },
+      // Elective II
+      {
+        id: "qc", code: "PEC361ACOM", name: "Quantum Computing", shortName: "Quantum Computing",
+        category: "Elective II (PEC361)", group: "pec2", kind: "theory",
+        credits: 3, marks: 100, exam: "CCE: 30 | ESE: 70", searchTag: "Quantum Computing",
+        playlists: [
+          { title: "Understanding Quantum Information & Computation", channel: "Qiskit", url: "https://www.youtube.com/playlist?list=PLOFEBzvs-VvqKKMXX4vbi4EB1uaErFMSO" }
+        ],
+        units: [
+          { num: 1, title: "Foundations & Bloch Sphere", hours: "09 Hrs", topics: ["Classical Bits vs Qubits", "Superposition & Entanglement", "Dirac Notation & Bloch Sphere Representation"] },
+          { num: 2, title: "Math & Single-Qubit Gates", hours: "09 Hrs", topics: ["Hilbert Spaces, Tensors & Unitary Operators", "Single-Qubit Gates: X, Y, Z, H, Phase & Rotation", "Measurement & Probability"] },
+          { num: 3, title: "Multi-Qubit Systems & Teleportation", hours: "09 Hrs", topics: ["Tensor Products & Controlled Gates (CNOT, CZ)", "Bell States & Quantum Entanglement", "No-Cloning Theorem & Quantum Teleportation"] },
+          { num: 4, title: "Quantum Algorithms & Error Correction", hours: "09 Hrs", topics: ["Deutsch & Deutsch-Jozsa Algorithms", "Grover's Search Algorithm", "Shor's Factoring Algorithm", "3-Qubit & Shor's 9-Qubit Error Correction"] },
+          { num: 5, title: "Qiskit, Cirq & Quantum AI", hours: "09 Hrs", topics: ["Qiskit & Cirq Quantum Programming", "Quantum Cryptography Basics", "Quantum Machine Learning (QML) & IBM Quantum"] }
+        ]
+      },
+      {
+        id: "ds", code: "PEC361BCOM", name: "Distributed Systems", shortName: "Distributed Systems",
+        category: "Elective II (PEC361)", group: "pec2", kind: "theory",
+        credits: 3, marks: 100, exam: "CCE: 30 | ESE: 70", searchTag: "Distributed Systems",
+        playlists: [
+          { title: "Distributed Systems Lecture Series", channel: "Martin Kleppmann", url: "https://www.youtube.com/playlist?list=PLeKd45zvjcDFUEv_ohr_HdUFe97RItdiB" }
+        ],
+        units: [
+          { num: 1, title: "Architectures & Middleware", hours: "09 Hrs", topics: ["Design Goals, Transparency & Scalability", "Layered, Object-Based & Pub-Sub Architectures", "Middleware Organization (Wrappers, Interceptors)"] },
+          { num: 2, title: "Communication & Synchronization", hours: "09 Hrs", topics: ["Remote Procedure Calls (RPC) & Message Queuing", "Lamport's Logical Clocks & Vector Clocks", "Mutual Exclusion Algorithms", "Election Algorithms (Bully, Ring)"] },
+          { num: 3, title: "Consistency & Replication", hours: "09 Hrs", topics: ["Data-Centric & Client-Centric Consistency Models", "Primary-Based & Replicated-Write Protocols", "Content Replication & Distribution"] },
+          { num: 4, title: "Distributed File Systems & Naming", hours: "09 Hrs", topics: ["DFS File Models, Caching & Fault Tolerance", "Flat, Structured & Attribute-Based Naming", "Case Studies: NFS, AFS & DCE DFS"] },
+          { num: 5, title: "Advanced Distributed Systems", hours: "09 Hrs", topics: ["Gossip Protocols & DHTs (Chord, BitTorrent)", "CAP Theorem & FLP Impossibility", "Paxos & Raft Consensus", "Byzantine Generals & Blockchain"] }
+        ]
+      },
+      {
+        id: "uxui", code: "PEC361CCOM", name: "UX/UI Design", shortName: "UX/UI Design",
+        category: "Elective II (PEC361)", group: "pec2", kind: "theory",
+        credits: 3, marks: 100, exam: "CCE: 30 | ESE: 70", searchTag: "UI UX Design",
+        playlists: [
+          { title: "Figma Design for Beginners", channel: "Figma Official", url: "https://www.youtube.com/playlist?list=PLXDU_eVOJTx5IuSrbtanZHnDuPB3Hx0hq" }
+        ],
+        units: [
+          { num: 1, title: "Design Thinking & Golden Rules", hours: "09 Hrs", topics: ["Design Thinking Process & UCD", "Shneiderman's Eight Golden Rules & Gestalt Principles", "Personas, User Stories & Affinity Mapping"] },
+          { num: 2, title: "Usability Engineering & Heuristics", hours: "09 Hrs", topics: ["Fitts's Law & Hick's Law", "Nielsen's Usability Heuristics & Cognitive Walkthrough", "A/B Testing, Think-Aloud & Heatmaps"] },
+          { num: 3, title: "Information Architecture & Sitemaps", hours: "09 Hrs", topics: ["UX Phases: Strategy & Scope", "Information Architecture & Sitemaps", "Treejack Testing & Analysis"] },
+          { num: 4, title: "Wireframing, Figma & Prototyping", hours: "09 Hrs", topics: ["Low-Fi vs High-Fi Wireframes & Grids", "Interactive Prototyping & Micro-interactions", "Figma Collaborative Workflows & Handoff"] },
+          { num: 5, title: "Future UX (Voice, AR/VR)", hours: "09 Hrs", topics: ["Voice UI & Conversational UX", "Designing for Wearables & IoT", "AR/VR/MR & Industry-Specific UX"] }
+        ]
+      },
+      {
+        id: "sp", code: "PEC361DCOM", name: "System Programming", shortName: "System Programming",
+        category: "Elective II (PEC361)", group: "pec2", kind: "theory",
+        credits: 3, marks: 100, exam: "CCE: 30 | ESE: 70", searchTag: "System Programming",
+        playlists: [
+          { title: "Compiler Design", channel: "Neso Academy", url: "https://www.youtube.com/playlist?list=PLBlnK6fEyqRjT3oJxFXRgjPNzeS-LFY-q" }
+        ],
+        units: [
+          { num: 1, title: "Assemblers & Language Processors", hours: "09 Hrs", topics: ["System Software & Bootstrapping", "Symbol, Literal & Pool Tables", "One-Pass & Two-Pass Assemblers"] },
+          { num: 2, title: "Macro Processors, Linkers & Loaders", hours: "09 Hrs", topics: ["Macro Expansion & Nested Macros", "Static vs Dynamic Linking & Relocation", "Absolute & General Loading Schemes"] },
+          { num: 3, title: "Lexers, CFG & Parsing", hours: "09 Hrs", topics: ["Lexical Analysis: Tokens, Patterns, Lexemes", "Top-Down LL Parsing", "Bottom-Up LR Parsing & SDT", "LEX/FLEX & YACC/BISON"] },
+          { num: 4, title: "Compilers, Interpreters & Debuggers", hours: "09 Hrs", topics: ["Phases of a Compiler & Optimization", "Compiler vs Interpreter", "Debuggers (GDB & IDE Debuggers)"] },
+          { num: 5, title: "Device Drivers, JVM & Docker", hours: "09 Hrs", topics: ["Character, Block & Network Device Drivers", "JIT Compilers & Virtual Machines (JVM, CLR)", "Hypervisors & Docker Containers"] }
+        ]
+      },
+      // Elective III + Matching Lab
+      {
+        id: "ir", code: "PEC362ACOM", name: "Information Retrieval", shortName: "Information Retrieval",
+        category: "Elective III (PEC362)", group: "pec3", kind: "theory",
+        credits: 3, marks: 100, exam: "CCE: 30 | ESE: 70", searchTag: "Information Retrieval",
+        playlists: [
+          { title: "Introduction to Information Retrieval", channel: "NPTEL IITM", url: "https://www.youtube.com/playlist?list=PLyqSpQzTE6M_QawmzfKcVkvte5ijTUozS" }
+        ],
+        units: [
+          { num: 1, title: "Text Processing & TF-IDF", hours: "09 Hrs", topics: ["Tokenization, Stop Words, Porter Stemming, Lemmatization", "TF, IDF & TF-IDF Weighting", "Inverted Index & Cosine Similarity"] },
+          { num: 2, title: "IR Models (Boolean, VSM, BM25)", hours: "09 Hrs", topics: ["Boolean Retrieval Model", "Vector Space Model (VSM) & Ranking", "Probabilistic Model, BM25 & Relevance Feedback"] },
+          { num: 3, title: "Index Compression & Ontology", hours: "09 Hrs", topics: ["Precision, Recall, F1 & MAP", "Ontology & Semantic Web Languages", "Huffman, Arithmetic & Gap Compression"] },
+          { num: 4, title: "Web Crawling & Scraping", hours: "09 Hrs", topics: ["Search Engine Architecture & Crawlers (Googlebot)", "Link Analysis & Ranking", "Python Web Scraping (Requests, BeautifulSoup)"] },
+          { num: 5, title: "XML, RecSys & Semantic Web", hours: "09 Hrs", topics: ["XML Retrieval (Text vs Data-Centric)", "Collaborative & Content-Based RecSys", "Semantic Web Basics"] }
+        ]
+      },
+      {
+        id: "ir-lab", code: "PEC363COM (IR)", name: "Elective III Lab — Information Retrieval", shortName: "IR Lab",
+        category: "Elective III Lab (PEC363)", group: "pec3-lab", matchElective: "ir", kind: "lab",
+        credits: 2, marks: 75, exam: "TW: 25 | PR: 50", searchTag: "Information Retrieval Lab",
+        playlists: [{ title: "Introduction to Information Retrieval", channel: "NPTEL IITM", url: "https://www.youtube.com/playlist?list=PLyqSpQzTE6M_QawmzfKcVkvte5ijTUozS" }],
+        labs: [
+          { num: "1", text: "Conflation-Based Text Document Representation" },
+          { num: "2", text: "Single-Pass Clustering for Text Documents" },
+          { num: "3", text: "Document Retrieval Using Inverted File Indexing" },
+          { num: "4", text: "IR Evaluation (Precision, Recall, F-Measure, E-Measure)" },
+          { num: "5", text: "IR-Based Recommendation System Case Study" },
+          { num: "6", text: "Basic PageRank Algorithm Implementation" },
+          { num: "MP", text: "Mini-Project (Boolean/PageRank/K-Means/Stemmer)", badge: "Team 3-4" }
+        ]
+      },
+      {
+        id: "dva", code: "PEC362BCOM", name: "Data Visualization and Analytics", shortName: "Data Viz & Analytics",
+        category: "Elective III (PEC362)", group: "pec3", kind: "theory",
+        credits: 3, marks: 100, exam: "CCE: 30 | ESE: 70", searchTag: "Data Visualization Analytics",
+        playlists: [
+          { title: "Tableau Tutorial", channel: "TutorialsPoint", url: "https://www.youtube.com/playlist?list=PLWPirh4EWFpGXTBu8ldLZGJCUeTMBpJFK" }
+        ],
+        units: [
+          { num: 1, title: "5 V's & Data Analytics Lifecycle", hours: "09 Hrs", topics: ["5 V's of Big Data & BI vs Data Science", "Data Wrangling Methods", "6 Phases of Data Analytics Lifecycle"] },
+          { num: 2, title: "Inferential Statistics", hours: "09 Hrs", topics: ["Central Tendency & Dispersion", "Bayes' Theorem & Pearson Correlation", "Hypothesis Testing, Chi-Square & t-Test"] },
+          { num: 3, title: "Predictive Analytics", hours: "09 Hrs", topics: ["Apriori Association Rules", "Linear/Logistic Regression & Decision Trees", "Scikit-learn & K-Means Clustering"] },
+          { num: 4, title: "Text Analytics & AUC-ROC", hours: "09 Hrs", topics: ["Text Preprocessing, Bag of Words & TF-IDF", "Naïve Bayes Text Classifier", "Confusion Matrix & AUC-ROC Curves"] },
+          { num: 5, title: "Python Plots, Tableau, Hadoop & Spark", hours: "09 Hrs", topics: ["Python Visualization (Heatmap, Box, Density, Funnel)", "Tableau Data Visualization", "Hadoop HDFS, MapReduce & Apache Spark"] }
+        ]
+      },
+      {
+        id: "dva-lab", code: "PEC363COM (DVA)", name: "Elective III Lab — Data Viz & Analytics", shortName: "DVA Lab",
+        category: "Elective III Lab (PEC363)", group: "pec3-lab", matchElective: "dva", kind: "lab",
+        credits: 2, marks: 75, exam: "TW: 25 | PR: 50", searchTag: "Data Visualization Python Tableau",
+        playlists: [{ title: "Tableau Tutorial", channel: "TutorialsPoint", url: "https://www.youtube.com/playlist?list=PLWPirh4EWFpGXTBu8ldLZGJCUeTMBpJFK" }],
+        labs: [
+          { num: "A1", text: "Data Wrangling I (Pandas missing values & encoding)" },
+          { num: "A2", text: "Data Wrangling II (Normalization, pivot, melt)" },
+          { num: "A3", text: "Linear Regression on Boston Housing Dataset" },
+          { num: "A4", text: "Logistic Regression on Social_Network_Ads.csv" },
+          { num: "A5", text: "Naïve Bayes on Spam Mail Dataset" },
+          { num: "A6", text: "Text Analytics (Tokenize, POS, TF-IDF)" },
+          { num: "A7", text: "Seaborn Visualizations on Titanic Dataset" },
+          { num: "A8", text: "Geographic Data Visualization using Tableau" },
+          { num: "B1", text: "Hadoop Setup & Configuration" },
+          { num: "B2", text: "Word Count using Hadoop MapReduce / Spark Scala" },
+          { num: "MP", text: "Mini-Project: Sentiment / COVID Dashboard / Fraud", badge: "Team 3-4" }
+        ]
+      },
+      {
+        id: "cns", code: "PEC362CCOM", name: "Cryptography and Network Security", shortName: "Cryptography & Security",
+        category: "Elective III (PEC362)", group: "pec3", kind: "theory",
+        credits: 3, marks: 100, exam: "CCE: 30 | ESE: 70", searchTag: "Cryptography Network Security",
+        playlists: [
+          { title: "Cryptography & Network Security", channel: "Neso Academy", url: "https://www.youtube.com/playlist?list=PLBlnK6fEyqRgJU3EsOYDTW7m6SUmW6kII" }
+        ],
+        units: [
+          { num: 1, title: "Security Basics & Steganography", hours: "09 Hrs", topics: ["Active vs Passive Security Attacks", "Security Services & Mechanisms (CIA)", "Steganography Fundamentals"] },
+          { num: 2, title: "Classical & Modern Ciphers", hours: "09 Hrs", topics: ["Caesar, Playfair, Hill & Transposition Ciphers", "DES, 3DES & AES Block Ciphers", "RSA Algorithm, Diffie-Hellman & ECC"] },
+          { num: 3, title: "Hashes, Signatures & X.509", hours: "09 Hrs", topics: ["SHA, SHA-3, MD5 & MACs", "Digital Signatures & DSS", "X.509 Certificates, HTTPS, SSH & PGP"] },
+          { num: 4, title: "IPSec, SSL/TLS & SET", hours: "09 Hrs", topics: ["IPSec Architecture: AH, ESP & VPN", "SSL/TLS Record & Handshake Protocols", "Email Security (S/MIME) & SET"] },
+          { num: 5, title: "IDS, Firewall, WPA3 & Web Attacks", hours: "09 Hrs", topics: ["IDS, Honeypots, Firewalls & IPS", "Wireless Security: WEP, WPA2, WPA3", "Web Attacks: XSS, SQL Injection, CSRF", "Blockchain & Cloud/IoT Security"] }
+        ]
+      },
+      {
+        id: "cns-lab", code: "PEC363COM (CNS)", name: "Elective III Lab — Cryptography & Security", shortName: "CNS Lab",
+        category: "Elective III Lab (PEC363)", group: "pec3-lab", matchElective: "cns", kind: "lab",
+        credits: 2, marks: 75, exam: "TW: 25 | PR: 50", searchTag: "Cryptography Security Lab",
+        playlists: [{ title: "Cryptography & Network Security", channel: "Neso Academy", url: "https://www.youtube.com/playlist?list=PLBlnK6fEyqRgJU3EsOYDTW7m6SUmW6kII" }],
+        labs: [
+          { num: "1", text: "Classical Ciphers (Caesar, Playfair, Vigenère)" },
+          { num: "2", text: "Symmetric Encryption: AES / DES" },
+          { num: "3", text: "RSA Public Key Cryptography" },
+          { num: "4", text: "Diffie-Hellman Key Exchange" },
+          { num: "5", text: "Digital Signature Generation & Verification" },
+          { num: "6", text: "Packet Analysis using Wireshark" },
+          { num: "7", text: "Basic Firewall Configuration (iptables / Windows)" },
+          { num: "8", text: "SSL/TLS Self-Signed Cert with OpenSSL" },
+          { num: "9", text: "SHA-256 Hashing & HMAC Implementation" },
+          { num: "10", text: "Mini-Project: Crypto-Stego OR SQLi Attack & Defense", badge: "Mini-Project" }
+        ]
+      },
+      {
+        id: "adbms", code: "PEC362DCOM", name: "Advanced Databases", shortName: "Advanced Databases",
+        category: "Elective III (PEC362)", group: "pec3", kind: "theory",
+        credits: 3, marks: 100, exam: "CCE: 30 | ESE: 70", searchTag: "Advanced DBMS",
+        playlists: [
+          { title: "Advanced DBMS Playlist", channel: "Learning Hub", url: "https://www.youtube.com/playlist?list=PLG-Krptdr5SEPD5-Hfk2bUKvzK2_8X0lA" }
+        ],
+        units: [
+          { num: 1, title: "Architectures, Fragmentation & Cloud", hours: "09 Hrs", topics: ["2-Tier & 3-Tier Client-Server Architectures", "Data Fragmentation & Replication", "Shared Memory/Disk/Nothing & Cloud DBaaS"] },
+          { num: 2, title: "Query Cost & Optimization", hours: "09 Hrs", topics: ["Measures of Query Cost & Joins", "Relational Algebra Transformations", "Materialized Views & Distributed Query Opt"] },
+          { num: 3, title: "Transactions, 2PL, WAL & ARIES", hours: "09 Hrs", topics: ["Conflict & View Serializability", "Lock-Based (2PL), Timestamp & Validation Protocols", "Log-Based Recovery, WAL & ARIES Algorithm"] },
+          { num: 4, title: "Parallel, Distributed & XML", hours: "09 Hrs", topics: ["Parallel DB Speedup & Scale-up", "Distributed DBMS Architecture", "XML Schema/DTD, XPath, XQuery & FLWOR"] },
+          { num: 5, title: "Security, RBAC & NewSQL", hours: "09 Hrs", topics: ["RBAC Authorization & Column Encryption", "SQL Injection, Audit Trails & Masking", "NewSQL, NoSQL & Cloud DB Security"] }
+        ]
+      },
+      {
+        id: "adbms-lab", code: "PEC363COM (ADBMS)", name: "Elective III Lab — Advanced Databases", shortName: "ADBMS Lab",
+        category: "Elective III Lab (PEC363)", group: "pec3-lab", matchElective: "adbms", kind: "lab",
+        credits: 2, marks: 75, exam: "TW: 25 | PR: 50", searchTag: "Advanced DBMS SQL Lab",
+        playlists: [{ title: "Advanced DBMS Playlist", channel: "Learning Hub", url: "https://www.youtube.com/playlist?list=PLG-Krptdr5SEPD5-Hfk2bUKvzK2_8X0lA" }],
+        labs: [
+          { num: "1", text: "2-Tier Client-Server Architecture (collegedb CRUD)" },
+          { num: "2", text: "Distributed DB Horizontal/Vertical Fragmentation" },
+          { num: "3", text: "Query Optimization & Materialized Views" },
+          { num: "4", text: "Distributed Sales Global Aggregation Plan" },
+          { num: "5", text: "MySQL Transaction Isolation Levels" },
+          { num: "6", text: "Log-Based Recovery Simulation" },
+          { num: "7", text: "Schedule Conflict Serializability Checker" },
+          { num: "8", text: "UNDO / REDO Recovery Algorithm Simulation" },
+          { num: "9", text: "SQL Injection Prevention Secure App" },
+          { num: "10", text: "Database Encryption & Monitoring Program" },
+          { num: "MP", text: "Mini-Project: Library / Retail Distributed DB", badge: "Team 3-4" }
+        ]
+      },
+      // MDM & VSE
+      {
+        id: "green", code: "MDM371COM", name: "Green Computing", shortName: "Green Computing",
+        category: "MDM (Tutorial + Lab)", group: "core", kind: "hybrid",
+        credits: 3, marks: 50, exam: "TW: 25 | OR: 25", searchTag: "Green Computing",
+        playlists: [
+          { title: "Green Computing Playlist", channel: "Rohini CSE Tech Talk", url: "https://www.youtube.com/playlist?list=PLSfXrp7xkmMBV-gPXxMclt4qJqObuoCnZ" }
+        ],
+        units: [
+          { num: 1, title: "Fundamentals & E-Waste", hours: "03 Hrs", topics: ["Need & Objectives of Green Computing", "Environmental Impact of IT & E-Waste", "Green Procurement & Sustainable IT"] },
+          { num: 2, title: "Green Assets & BPM", hours: "03 Hrs", topics: ["Green Buildings, Data Centres & Networks", "Green Business Process Management", "Green Enterprise Architecture"] },
+          { num: 3, title: "Data Centres, PUE & Cooling", hours: "03 Hrs", topics: ["Power Usage Effectiveness (PUE) Metric", "Server Virtualization & Consolidation", "Liquid/Free Cooling & Renewable Integration"] },
+          { num: 4, title: "Compliance (WEEE/RoHS) & AI", hours: "03 Hrs", topics: ["WEEE Directive, RoHS & Environmental Laws", "AI-Driven Cooling & Workload Scheduling"] },
+          { num: 5, title: "AI in Green IT (Green AI)", hours: "03 Hrs", topics: ["AI Models for Carbon Footprint", "Smart IoT Sensors & Buildings", "Model Compression & Efficient Green AI"] }
+        ],
+        labs: [
+          { num: "A1", text: "Energy Consumption Audit of Computing Devices" },
+          { num: "A2", text: "Campus E-Waste Survey & Classification" },
+          { num: "A5", text: "Data Center PUE Efficiency Calculation" },
+          { num: "A6", text: "Virtualization Server Consolidation Demo" },
+          { num: "B1", text: "Carbon Footprint Report" },
+          { num: "MP", text: "Mini-Project: Lab Audit / Green IT Design", badge: "Team 3-4" }
+        ]
+      },
+      {
+        id: "solar", code: "VSE372COM", name: "Solar Technology and Maintenance", shortName: "Solar Technology",
+        category: "VSE (Practical)", group: "core", kind: "lab",
+        credits: 1, marks: 50, exam: "TW: 50", searchTag: "Solar PV System",
+        playlists: [
+          { title: "Solar Photovoltaics Fundamentals", channel: "NPTEL IIT Roorkee", url: "https://www.youtube.com/playlist?list=PLLy_2iUCG87Dxsmc322YcSuNl_KCEbqPl" }
+        ],
+        labs: [
+          { num: "1*", text: "Solar Irradiance Measurement (Pyranometer/Lux Meter)", badge: "Compulsory" },
+          { num: "2*", text: "I-V and P-V Characteristics of Solar PV Module", badge: "Compulsory" },
+          { num: "3", text: "Grid-Tied, Hybrid & Off-Grid PV Survey" },
+          { num: "4", text: "Series & Parallel PV Array Mismatch Study" },
+          { num: "5", text: "Standalone Solar PV Wiring & BOM (100W)" },
+          { num: "6", text: "Preventive Maintenance & 6-Month Cost Plan" },
+          { num: "7", text: "Grid-Tied Inverter Health & Fault Diagnosis" },
+          { num: "8", text: "Mounting Structure Assembly & Wind Load" },
+          { num: "9", text: "IoT Real-Time Solar PV Monitoring Dashboard" },
+          { num: "10*", text: "Industrial Visit to Solar Facility in Pune", badge: "Compulsory" }
+        ]
+      }
+    ];
+
+    // =========================================================================
+    // STATE, PERSISTENCE (GMAIL-KEYED LOCAL STORAGE) & HELPERS
+    // =========================================================================
+    const ACCOUNTS_KEY = "studywithab_accounts_v1";
+    const CURRENT_USER_KEY = "studywithab_current_gmail_v1";
+    const THEME_KEY = "studywithab_theme_v1";
+
+    let currentTheme = localStorage.getItem(THEME_KEY) || "light";
+    let accounts = {};
+    try { accounts = JSON.parse(localStorage.getItem(ACCOUNTS_KEY) || "{}"); } catch (e) { accounts = {}; }
+
+    let activeGmail = localStorage.getItem(CURRENT_USER_KEY) || "";
+    let currentView = "home"; // home | progress | playlists | tools | <courseId>
+    let currentTab = "syllabus"; // syllabus | labs | resources
+    let historyFilter = "all";
+    let mobileMenuOpen = false;
+
+    // OTP transient state
+    let otpSent = false;
+    let demoOtpCode = "";
+    let otpCountdown = 0;
+    let otpTimerHandle = null;
+
+    // Pomodoro transient state
+    let pomoMode = 25; // minutes
+    let pomoSeconds = 25 * 60;
+    let pomoRunning = false;
+    let pomoInterval = null;
+
+    function normGmail(g) { return String(g || "").trim().toLowerCase(); }
+    function escapeHtml(s) {
+      return String(s || "").replace(/[&<>"']/g, m => ({
+        "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
+      }[m]));
+    }
+    function cleanQ(str) {
+      return String(str || "").replace(/\(.*?\)/g, " ").replace(/[:;|,/–—•→*]/g, " ").replace(/\s+/g, " ").trim().slice(0, 80);
+    }
+    function ytUrl(tag, text) {
+      return `https://www.youtube.com/results?search_query=${encodeURIComponent(`${tag} ${cleanQ(text)} lecture`)}`;
+    }
+    function pptUrl(tag, text) {
+      return `https://www.google.com/search?q=${encodeURIComponent(`${tag} ${cleanQ(text)} filetype:ppt OR filetype:pptx`)}`;
+    }
+    function slidesUrl(tag, text) {
+      return `https://www.slideshare.net/search/slideshow?searchfrom=header&q=${encodeURIComponent(`${tag} ${cleanQ(text)}`)}`;
+    }
+    function guideUrl(tag, text) {
+      return `https://www.google.com/search?q=${encodeURIComponent(`${tag} ${cleanQ(text)} github OR geeksforgeeks`)}`;
+    }
+
+    function saveAccounts() {
+      try { localStorage.setItem(ACCOUNTS_KEY, JSON.stringify(accounts)); } catch (e) {}
+    }
+
+    function getUser() {
+      if (!activeGmail || !accounts[activeGmail]) return null;
+      return accounts[activeGmail];
+    }
+
+    function ensureUserObj(name, gmail, phone) {
+      const key = normGmail(gmail);
+      if (!accounts[key]) {
+        accounts[key] = {
+          name: name.trim(),
+          gmail: key,
+          phone: phone.trim(),
+          elective2: "qc",
+          elective3: "cns",
+          onlyMySem: true,
+          done: {},
+          history: [], // [{ key, title, courseCode, label, ts }]
+          xp: 20, // Welcome bonus
+          streak: 1,
+          lastActiveDay: new Date().toISOString().slice(0, 10),
+          notes: ""
+        };
+      } else {
+        if (name && name.trim()) accounts[key].name = name.trim();
+        if (phone && phone.trim()) accounts[key].phone = phone.trim();
+        updateStreak(accounts[key]);
+      }
+      saveAccounts();
+      return accounts[key];
+    }
+
+    function updateStreak(u) {
+      const today = new Date().toISOString().slice(0, 10);
+      if (u.lastActiveDay === today) return;
+      const yesterday = new Date(Date.now() - 86400000).toISOString().slice(0, 10);
+      u.streak = u.lastActiveDay === yesterday ? (u.streak || 0) + 1 : 1;
+      u.lastActiveDay = today;
+    }
+
+    function applyTheme() {
+      document.documentElement.setAttribute("data-theme", currentTheme);
+      localStorage.setItem(THEME_KEY, currentTheme);
+    }
+
+    function toggleTheme() {
+      currentTheme = currentTheme === "dark" ? "light" : "dark";
+      applyTheme();
+      render();
+    }
+
+    // Toast notification (zero alert())
+    function showToast(msg, type = "info") {
+      const box = document.getElementById("toastContainer");
+      const el = document.createElement("div");
+      const colors = {
+        success: "bg-emerald-600 text-white",
+        error: "bg-rose-600 text-white",
+        xp: "bg-indigo-600 text-white",
+        info: "bg-slate-800 text-white"
+      };
+      el.className = `pointer-events-auto px-4 py-2.5 rounded-xl text-xs font-semibold shadow-lg transition-all duration-200 ${colors[type] || colors.info}`;
+      el.textContent = msg;
+      box.appendChild(el);
+      setTimeout(() => {
+        el.style.opacity = "0";
+        el.style.transform = "translateY(8px)";
+        setTimeout(() => el.remove(), 220);
+      }, 2800);
+    }
+
+    // Custom confirm modal (zero confirm())
+    function askConfirm(title, msg, onOk) {
+      const modal = document.getElementById("confirmModal");
+      document.getElementById("confirmTitle").textContent = title;
+      document.getElementById("confirmMsg").textContent = msg;
+      modal.classList.remove("hidden");
+      modal.classList.add("flex");
+      const close = () => { modal.classList.add("hidden"); modal.classList.remove("flex"); };
+      document.getElementById("confirmCancel").onclick = close;
+      document.getElementById("confirmOk").onclick = () => { close(); onOk(); };
+    }
+
+    // Light Confetti Burst on full unit completion
+    function launchConfetti() {
+      const canvas = document.getElementById("confettiCanvas");
+      const ctx = canvas.getContext("2d");
+      canvas.width = window.innerWidth;
+      canvas.height = window.innerHeight;
+      const colors = ["#4f46e5", "#06b6d4", "#facc15", "#22c55e", "#f43f5e", "#a855f7"];
+      const pieces = Array.from({ length: 90 }, () => ({
+        x: Math.random() * canvas.width,
+        y: -10 - Math.random() * 120,
+        r: 4 + Math.random() * 5,
+        c: colors[Math.floor(Math.random() * colors.length)],
+        vx: -2.5 + Math.random() * 5,
+        vy: 3 + Math.random() * 4.5,
+        rot: Math.random() * 360
+      }));
+      let frames = 0;
+      function draw() {
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        pieces.forEach(p => {
+          p.x += p.vx;
+          p.y += p.vy;
+          p.rot += 5;
+          ctx.save();
+          ctx.translate(p.x, p.y);
+          ctx.rotate((p.rot * Math.PI) / 180);
+          ctx.fillStyle = p.c;
+          ctx.fillRect(-p.r / 2, -p.r / 2, p.r, p.r * 0.65);
+          ctx.restore();
+        });
+        frames++;
+        if (frames < 120) requestAnimationFrame(draw);
+        else ctx.clearRect(0, 0, canvas.width, canvas.height);
+      }
+      draw();
+    }
+
+    // Web Audio Chime for Pomodoro completion
+    function playChime() {
+      try {
+        const AudioCtx = window.AudioContext || window.webkitAudioContext;
+        const ctx = new AudioCtx();
+        [523.25, 659.25, 783.99].forEach((freq, i) => {
+          const osc = ctx.createOscillator();
+          const gain = ctx.createGain();
+          osc.type = "sine";
+          osc.frequency.value = freq;
+          gain.gain.setValueAtTime(0.15, ctx.currentTime + i * 0.14);
+          gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + i * 0.14 + 0.5);
+          osc.connect(gain);
+          gain.connect(ctx.destination);
+          osc.start(ctx.currentTime + i * 0.14);
+          osc.stop(ctx.currentTime + i * 0.14 + 0.55);
+        });
+      } catch (e) {}
+    }
+
+    // Course / Progress Helpers
+    function isMyCourse(u, c) {
+      if (c.group === "core") return true;
+      if (c.group === "pec2") return c.id === u.elective2;
+      if (c.group === "pec3") return c.id === u.elective3;
+      if (c.group === "pec3-lab") return c.matchElective === u.elective3;
+      return true;
+    }
+
+    function courseKeys(c) {
+      const keys = [];
+      (c.units || []).forEach(unit => unit.topics.forEach((_, ti) => keys.push(`${c.id}:u${unit.num}:${ti}`)));
+      (c.labs || []).forEach((_, li) => keys.push(`${c.id}:l:${li}`));
+      return keys;
+    }
+
+    function courseProgress(u, c) {
+      const keys = courseKeys(c);
+      const done = keys.filter(k => u.done[k]).length;
+      return { done, total: keys.length, pct: keys.length ? Math.round((done / keys.length) * 100) : 0 };
+    }
+
+    function overallProgress(u) {
+      let done = 0, total = 0;
+      CURRICULUM.filter(c => isMyCourse(u, c)).forEach(c => {
+        const p = courseProgress(u, c);
+        done += p.done; total += p.total;
+      });
+      return { done, total, pct: total ? Math.round((done / total) * 100) : 0 };
+    }
+
+    function getNextUpItems(u, limit = 3) {
+      const out = [];
+      for (const c of CURRICULUM.filter(x => isMyCourse(u, x))) {
+        for (const unit of (c.units || [])) {
+          for (let ti = 0; ti < unit.topics.length; ti++) {
+            const key = `${c.id}:u${unit.num}:${ti}`;
+            if (!u.done[key]) {
+              out.push({ key, title: unit.topics[ti], course: c, label: `Unit ${unit.num}` });
+              if (out.length >= limit) return out;
+            }
+          }
+        }
+        for (let li = 0; li < (c.labs || []).length; li++) {
+          const key = `${c.id}:l:${li}`;
+          if (!u.done[key]) {
+            out.push({ key, title: c.labs[li].text, course: c, label: `Lab #${c.labs[li].num}` });
+            if (out.length >= limit) return out;
+          }
+        }
+      }
+      return out;
+    }
+
+    function toggleItem(key, title, courseCode, label, unitMeta) {
+      const u = getUser();
+      if (!u) return;
+      const nowDone = !u.done[key];
+      if (nowDone) {
+        u.done[key] = true;
+        u.xp = (u.xp || 0) + 10;
+        updateStreak(u);
+        u.history.unshift({ key, title, courseCode, label, ts: Date.now() });
+        if (u.history.length > 150) u.history.pop();
+        showToast(`+10 XP! Completed: ${title.slice(0, 38)}`, "xp");
+        // Check full unit completion for confetti
+        if (unitMeta) {
+          const c = CURRICULUM.find(x => x.id === unitMeta.cid);
+          const un = c && c.units && c.units.find(x => x.num === unitMeta.unum);
+          if (un && un.topics.every((_, ti) => u.done[`${c.id}:u${un.num}:${ti}`])) {
+            u.xp += 25;
+            launchConfetti();
+            showToast(`Unit ${un.num} Completed! +25 Bonus XP`, "success");
+          }
+        }
+      } else {
+        delete u.done[key];
+        u.history = u.history.filter(h => h.key !== key);
+        u.xp = Math.max(0, (u.xp || 0) - 10);
+        showToast("Item marked incomplete", "info");
+      }
+      saveAccounts();
+      render();
+    }
+
+    function fmtTime(ts) {
+      const d = new Date(ts);
+      return d.toLocaleString("en-IN", { day: "2-digit", month: "short", hour: "2-digit", minute: "2-digit" });
+    }
+
+    // =========================================================================
+    // LOGIN GATE & DEMO OTP
+    // =========================================================================
+    function renderLogin() {
+      const savedList = Object.values(accounts).filter(a => a.gmail !== "guest@studywithab.local");
+      return `
+        <div class="min-h-screen flex items-center justify-center p-4 sm:p-6">
+          <div class="theme-card w-full max-w-5xl overflow-hidden grid grid-cols-1 lg:grid-cols-12 shadow-xl">
+            <!-- Left Gradient Brand Hero -->
+            <div class="lg:col-span-5 p-8 sm:p-10 text-white flex flex-col justify-between relative overflow-hidden" style="background: linear-gradient(145deg, #312e81 0%, #4f46e5 55%, #06b6d4 100%);">
+              <div class="absolute -right-12 -bottom-12 w-56 h-56 rounded-full bg-white/10 pointer-events-none"></div>
+              <div class="absolute -left-8 top-1/3 w-36 h-36 rounded-full bg-cyan-300/15 pointer-events-none"></div>
+              <div class="relative z-10">
+                <div class="flex items-center gap-3 mb-8">
+                  ${getLogoSVG(48)}
+                  <div>
+                    ${getBrandWordmark("text-2xl", true)}
+                    <div class="text-xs text-cyan-100/90 font-medium">SPPU TE Comp • Sem VI Only</div>
+                  </div>
+                </div>
+                <h1 class="text-2xl sm:text-3xl font-extrabold leading-tight mb-3">Study Smarter.<br/>Track Every Unit.</h1>
+                <p class="text-sm text-indigo-100 leading-relaxed mb-6">
+                  Built exclusively for SPPU Third Year Computer Engineering <strong>Semester VI</strong> (2024 Pattern, NEP-2020, AY 2026–27) — zero clutter, no Semester V subjects.
+                </p>
+                <div class="space-y-3 text-sm text-white/95">
+                  <div class="flex items-center gap-2.5"><span class="w-6 h-6 rounded-lg bg-white/20 flex items-center justify-center text-xs">✓</span><span>Per-topic <strong>YouTube, PPT & Slides</strong> links</span></div>
+                  <div class="flex items-center gap-2.5"><span class="w-6 h-6 rounded-lg bg-white/20 flex items-center justify-center text-xs">✓</span><span>Live <strong>Syllabus %</strong>, XP Ranks & Streaks</span></div>
+                  <div class="flex items-center gap-2.5"><span class="w-6 h-6 rounded-lg bg-white/20 flex items-center justify-center text-xs">✓</span><span>Gmail-keyed <strong>Past Completed Works</strong> history</span></div>
+                  <div class="flex items-center gap-2.5"><span class="w-6 h-6 rounded-lg bg-white/20 flex items-center justify-center text-xs">✓</span><span>Built-in <strong>Pomodoro Timer</strong> & SGPA Estimator</span></div>
+                </div>
+              </div>
+              <div class="relative z-10 mt-8 pt-4 border-t border-white/20 text-xs text-indigo-100/80">
+                22 Credits • 700 Marks • Offline-Ready PWA Style
+              </div>
+            </div>
+
+            <!-- Right Login Form Card -->
+            <div class="lg:col-span-7 p-6 sm:p-10 flex flex-col justify-center">
+              <div class="flex items-center justify-between mb-6">
+                <div>
+                  <h2 class="text-xl font-extrabold m-0">Student Login</h2>
+                  <p class="text-xs mt-1" style="color:var(--text-soft)">Sign in with Gmail to save & resume your Semester VI progress</p>
+                </div>
+                <button onclick="toggleTheme()" class="p-2 rounded-lg border text-sm cursor-pointer" style="border-color:var(--border);background:var(--surface-2)" title="Toggle Theme">${currentTheme === "dark" ? "☀️" : "🌙"}</button>
+              </div>
+
+              ${savedList.length ? `
+                <div class="mb-5">
+                  <div class="text-[11px] font-bold uppercase tracking-wider mb-2" style="color:var(--text-soft)">Continue Saved Account</div>
+                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                    ${savedList.slice(0, 2).map(a => {
+                      const pct = overallProgress(a).pct;
+                      return `
+                        <button onclick="quickSwitch('${escapeHtml(a.gmail)}')" class="flex items-center justify-between p-2.5 rounded-xl border text-left hover:border-indigo-500 transition cursor-pointer" style="border-color:var(--border);background:var(--surface-2)">
+                          <div class="min-w-0 pr-2">
+                            <div class="text-xs font-bold truncate">${escapeHtml(a.name)}</div>
+                            <div class="text-[10.5px] truncate" style="color:var(--text-soft)">${escapeHtml(a.gmail)}</div>
+                          </div>
+                          <span class="px-2 py-0.5 rounded-full text-[10.5px] font-bold bg-indigo-600 text-white shrink-0">${pct}%</span>
+                        </button>
+                      `;
+                    }).join("")}
+                  </div>
+                </div>
+              ` : ""}
+
+              <div class="space-y-3.5">
+                <div>
+                  <label class="block text-[11px] font-bold uppercase tracking-wider mb-1" style="color:var(--text-soft)">Full Name</label>
+                  <input id="loginName" type="text" placeholder="e.g., Rohan Deshmukh" class="w-full px-3.5 py-2.5 rounded-xl border text-sm outline-none focus:border-indigo-500" style="border-color:var(--border);background:var(--surface-2);color:var(--text);" />
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                  <div>
+                    <label class="block text-[11px] font-bold uppercase tracking-wider mb-1" style="color:var(--text-soft)">Gmail Address</label>
+                    <input id="loginGmail" type="email" placeholder="student@gmail.com" class="w-full px-3.5 py-2.5 rounded-xl border text-sm outline-none focus:border-indigo-500" style="border-color:var(--border);background:var(--surface-2);color:var(--text);" />
+                  </div>
+                  <div>
+                    <label class="block text-[11px] font-bold uppercase tracking-wider mb-1" style="color:var(--text-soft)">Mobile Number (+91)</label>
+                    <div class="flex">
+                      <span class="inline-flex items-center px-3 rounded-l-xl border border-r-0 text-xs font-bold" style="border-color:var(--border);background:var(--surface-2);color:var(--text-soft);">+91</span>
+                      <input id="loginPhone" type="tel" maxlength="10" placeholder="9876543210" class="w-full px-3 py-2.5 rounded-r-xl border text-sm outline-none focus:border-indigo-500" style="border-color:var(--border);background:var(--surface-2);color:var(--text);" />
+                    </div>
+                  </div>
+                </div>
+
+                <div id="otpSection" class="${otpSent ? "" : "hidden"} p-3.5 rounded-xl border border-amber-300 bg-amber-50 dark:bg-amber-950/30 dark:border-amber-700/50 space-y-2.5">
+                  <div class="flex items-center justify-between flex-wrap gap-2">
+                    <div>
+                      <div class="text-[11px] font-bold text-amber-800 dark:text-amber-300">Demo OTP (No live SMS gateway)</div>
+                      <div class="text-lg font-black tracking-[0.22em] text-amber-900 dark:text-amber-200">${demoOtpCode}</div>
+                    </div>
+                    <button type="button" onclick="autoFillOtp()" class="px-3 py-1.5 rounded-lg text-xs font-bold bg-amber-500 hover:bg-amber-600 text-white cursor-pointer">Auto-fill</button>
+                  </div>
+                  <div class="flex gap-2">
+                    <input id="loginOtpInput" type="text" maxlength="6" placeholder="Enter 6-digit OTP" class="flex-1 px-3 py-2 rounded-lg border text-sm tracking-widest font-bold outline-none" style="border-color:var(--border);background:var(--surface);color:var(--text);" />
+                    <button type="button" id="resendOtpBtn" onclick="sendOtp()" ${otpCountdown > 0 ? "disabled" : ""} class="px-3 py-2 rounded-lg text-xs font-semibold border cursor-pointer disabled:opacity-50" style="border-color:var(--border);background:var(--surface);color:var(--text);">
+                      ${otpCountdown > 0 ? `Resend (${otpCountdown}s)` : "Resend OTP"}
+                    </button>
+                  </div>
+                </div>
+
+                <div class="flex flex-col sm:flex-row gap-2.5 pt-2">
+                  ${!otpSent ? `
+                    <button type="button" onclick="sendOtp()" class="flex-1 py-2.5 px-4 rounded-xl text-sm font-bold text-white shadow-md cursor-pointer transition hover:opacity-95" style="background: linear-gradient(135deg, #4f46e5, #06b6d4);">
+                      Send OTP & Continue →
+                    </button>
+                  ` : `
+                    <button type="button" onclick="verifyAndLogin()" class="flex-1 py-2.5 px-4 rounded-xl text-sm font-bold text-white shadow-md cursor-pointer transition hover:opacity-95" style="background: linear-gradient(135deg, #16a34a, #06b6d4);">
+                      Verify OTP & Enter Hub ✓
+                    </button>
+                  `}
+                  <button type="button" onclick="guestPreview()" class="py-2.5 px-4 rounded-xl text-sm font-semibold border cursor-pointer hover:border-indigo-500" style="border-color:var(--border);background:var(--surface-2);color:var(--text);">
+                    Quick Guest Preview
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function sendOtp() {
+      const name = (document.getElementById("loginName")?.value || "").trim();
+      const gmail = (document.getElementById("loginGmail")?.value || "").trim();
+      const phone = (document.getElementById("loginPhone")?.value || "").trim();
+      if (name.length < 2) return showToast("Please enter your full name.", "error");
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(gmail)) return showToast("Please enter a valid Gmail address.", "error");
+      if (!/^[6-9]\d{9}$/.test(phone)) return showToast("Enter a valid 10-digit Indian mobile number.", "error");
+
+      window.__pendingLogin = { name, gmail, phone };
+      demoOtpCode = String(Math.floor(100000 + Math.random() * 900000));
+      otpSent = true;
+      otpCountdown = 30;
+      if (otpTimerHandle) clearInterval(otpTimerHandle);
+      otpTimerHandle = setInterval(() => {
+        otpCountdown--;
+        const btn = document.getElementById("resendOtpBtn");
+        if (btn) {
+          btn.disabled = otpCountdown > 0;
+          btn.textContent = otpCountdown > 0 ? `Resend (${otpCountdown}s)` : "Resend OTP";
+        }
+        if (otpCountdown <= 0) clearInterval(otpTimerHandle);
+      }, 1000);
+
+      showToast("Demo OTP generated! Tap Auto-fill or enter it.", "success");
+      render();
+      // restore pending inputs
+      setTimeout(() => {
+        if (window.__pendingLogin) {
+          document.getElementById("loginName").value = window.__pendingLogin.name;
+          document.getElementById("loginGmail").value = window.__pendingLogin.gmail;
+          document.getElementById("loginPhone").value = window.__pendingLogin.phone;
+        }
+      }, 10);
+    }
+
+    function autoFillOtp() {
+      const el = document.getElementById("loginOtpInput");
+      if (el) el.value = demoOtpCode;
+    }
+
+    function verifyAndLogin() {
+      const typed = (document.getElementById("loginOtpInput")?.value || "").trim();
+      if (typed !== demoOtpCode) return showToast("Incorrect 6-digit OTP. Please try again.", "error");
+      const p = window.__pendingLogin || {
+        name: document.getElementById("loginName").value,
+        gmail: document.getElementById("loginGmail").value,
+        phone: document.getElementById("loginPhone").value
+      };
+      const u = ensureUserObj(p.name, p.gmail, p.phone);
+      activeGmail = u.gmail;
+      localStorage.setItem(CURRENT_USER_KEY, activeGmail);
+      otpSent = false;
+      currentView = "home";
+      showToast(`Welcome to studywithAB, ${u.name.split(" ")[0]}!`, "success");
+      render();
+    }
+
+    function quickSwitch(gmail) {
+      if (!accounts[gmail]) return;
+      activeGmail = gmail;
+      localStorage.setItem(CURRENT_USER_KEY, activeGmail);
+      updateStreak(accounts[gmail]);
+      saveAccounts();
+      currentView = "home";
+      showToast(`Welcome back, ${accounts[gmail].name.split(" ")[0]}!`, "success");
+      render();
+    }
+
+    function guestPreview() {
+      const u = ensureUserObj("Guest Student", "guest@studywithab.local", "9876543210");
+      activeGmail = u.gmail;
+      localStorage.setItem(CURRENT_USER_KEY, activeGmail);
+      currentView = "home";
+      showToast("Entered Quick Guest Preview", "info");
+      render();
+    }
+
+    function logoutUser() {
+      activeGmail = "";
+      localStorage.removeItem(CURRENT_USER_KEY);
+      otpSent = false;
+      render();
+    }
+
+    // =========================================================================
+    // MAIN APP SHELL & VIEWS
+    // =========================================================================
+    function goView(v, tab) {
+      currentView = v;
+      if (tab) currentTab = tab;
+      else {
+        const c = CURRICULUM.find(x => x.id === v);
+        if (c) currentTab = c.kind === "lab" ? "labs" : "syllabus";
+      }
+      mobileMenuOpen = false;
+      render();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function setElective(which, val) {
+      const u = getUser();
+      if (!u) return;
+      if (which === "e2") u.elective2 = val;
+      if (which === "e3") u.elective3 = val;
+      saveAccounts();
+      render();
+    }
+
+    function toggleOnlyMySem() {
+      const u = getUser();
+      u.onlyMySem = !u.onlyMySem;
+      saveAccounts();
+      render();
+    }
+
+    function renderProgressRing(pct) {
+      const r = 42, circ = 2 * Math.PI * r;
+      const offset = circ - (pct / 100) * circ;
+      return `
+        <div class="relative w-28 h-28 flex items-center justify-center shrink-0">
+          <svg class="w-28 h-28 -rotate-90 drop-shadow-md" viewBox="0 0 100 100">
+            <circle cx="50" cy="50" r="${r}" fill="none" stroke="rgba(255,255,255,0.2)" stroke-width="9"/>
+            <circle cx="50" cy="50" r="${r}" fill="none" stroke="#22d3ee" stroke-width="9"
+              stroke-linecap="round" stroke-dasharray="${circ.toFixed(1)}" stroke-dashoffset="${offset.toFixed(1)}"
+              style="transition: stroke-dashoffset 0.5s ease;"/>
+          </svg>
+          <div class="absolute inset-0 flex flex-col items-center justify-center text-white">
+            <span class="text-2xl font-black leading-none">${pct}%</span>
+            <span class="text-[10px] font-semibold opacity-85 mt-0.5">SYLLABUS</span>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderHome(u) {
+      const ov = overallProgress(u);
+      const rank = getRank(u.xp || 0);
+      const firstName = (u.name || "Student").split(" ")[0];
+      const tip = STUDY_TIPS[new Date().getDate() % STUDY_TIPS.length];
+      const nextUp = getNextUpItems(u, 3);
+      const visible = u.onlyMySem ? CURRICULUM.filter(c => isMyCourse(u, c)) : CURRICULUM;
+
+      return `
+        <!-- Hero Banner -->
+        <section class="rounded-2xl p-6 sm:p-7 text-white shadow-lg mb-5 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-5" style="background: linear-gradient(135deg, #312e81 0%, #4f46e5 55%, #06b6d4 100%);">
+          <div class="min-w-0">
+            <div class="flex flex-wrap items-center gap-2 mb-2.5">
+              <span class="px-2.5 py-1 rounded-full text-[11px] font-bold bg-white/20 backdrop-blur">${rank.icon} ${rank.label}</span>
+              <span class="px-2.5 py-1 rounded-full text-[11px] font-bold bg-amber-400/25 border border-amber-300/40">🔥 ${u.streak || 1} Day Streak</span>
+              <span class="px-2.5 py-1 rounded-full text-[11px] font-bold bg-cyan-400/25 border border-cyan-300/40">⚡ ${u.xp || 0} XP</span>
+            </div>
+            <h1 class="text-2xl sm:text-3xl font-extrabold m-0">Welcome back, ${escapeHtml(firstName)}!</h1>
+            <p class="text-sm text-indigo-100 mt-1.5 mb-0 max-w-xl">
+              SPPU TE Computer Engineering — <strong>Semester VI Only</strong> (2024 Pattern). You've completed <strong>${ov.done}</strong> of <strong>${ov.total}</strong> syllabus & lab items.
+            </p>
+          </div>
+          ${renderProgressRing(ov.pct)}
+        </section>
+
+        <!-- Daily Study Tip Strip -->
+        <div class="theme-card px-4 py-3 mb-5 flex items-center gap-3 text-xs sm:text-sm" style="background:var(--accent-bg);border-color:var(--accent-border);">
+          <span class="text-lg shrink-0">💡</span>
+          <span><strong>Daily SPPU Tip:</strong> ${escapeHtml(tip)}</span>
+        </div>
+
+        <!-- Stat Cards -->
+        <section class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-5">
+          <div class="theme-card p-4">
+            <div class="text-[11px] font-bold uppercase tracking-wider" style="color:var(--text-soft)">Syllabus Done</div>
+            <div class="text-2xl font-black mt-1">${ov.pct}%</div>
+            <div class="text-xs mt-0.5" style="color:var(--text-soft)">${ov.done} / ${ov.total} items</div>
+          </div>
+          <div class="theme-card p-4">
+            <div class="text-[11px] font-bold uppercase tracking-wider" style="color:var(--text-soft)">Streak & XP</div>
+            <div class="text-2xl font-black mt-1">🔥 ${u.streak || 1}d</div>
+            <div class="text-xs mt-0.5" style="color:var(--text-soft)">${u.xp || 0} total XP</div>
+          </div>
+          <div class="theme-card p-4">
+            <div class="text-[11px] font-bold uppercase tracking-wider" style="color:var(--text-soft)">Credits / Marks</div>
+            <div class="text-2xl font-black mt-1">22 / 700</div>
+            <div class="text-xs mt-0.5" style="color:var(--text-soft)">NEP-2020 Sem VI</div>
+          </div>
+          <div class="theme-card p-4">
+            <div class="text-[11px] font-bold uppercase tracking-wider" style="color:var(--text-soft)">Active Courses</div>
+            <div class="text-2xl font-black mt-1">9</div>
+            <div class="text-xs mt-0.5" style="color:var(--text-soft)">Sem V Removed</div>
+          </div>
+        </section>
+
+        <!-- Next Up & Past Completed Works -->
+        <section class="grid grid-cols-1 lg:grid-cols-12 gap-4 mb-6">
+          <div class="theme-card p-5 lg:col-span-7">
+            <div class="flex items-center justify-between mb-3">
+              <h2 class="text-sm font-extrabold m-0">🚀 Next Up — Jump Right In</h2>
+              <button onclick="goView('tools')" class="text-xs font-semibold hover:underline cursor-pointer" style="color:var(--accent)">Open Pomodoro →</button>
+            </div>
+            ${nextUp.length ? `
+              <div class="space-y-2.5">
+                ${nextUp.map(item => `
+                  <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 p-3 rounded-xl border" style="border-color:var(--border);background:var(--surface-2)">
+                    <div class="flex items-start gap-2.5 min-w-0">
+                      <input type="checkbox" class="mt-1 w-4 h-4 accent-indigo-600 cursor-pointer shrink-0" onchange="toggleItem('${item.key}','${escapeHtml(item.title).replace(/'/g,"\\'")}','${item.course.code}','${item.label}')" />
+                      <div class="min-w-0">
+                        <div class="text-xs font-bold leading-snug">${escapeHtml(item.title)}</div>
+                        <div class="text-[11px]" style="color:var(--text-soft)">${item.course.code} • ${item.label}</div>
+                      </div>
+                    </div>
+                    <div class="flex items-center gap-1.5 pl-6 sm:pl-0 shrink-0">
+                      <a href="${ytUrl(item.course.searchTag, item.title)}" target="_blank" rel="noopener" class="res-btn res-yt">YT</a>
+                      <a href="${pptUrl(item.course.searchTag, item.title)}" target="_blank" rel="noopener" class="res-btn res-ppt">PPT</a>
+                      <a href="${slidesUrl(item.course.searchTag, item.title)}" target="_blank" rel="noopener" class="res-btn res-sl">Slides</a>
+                    </div>
+                  </div>
+                `).join("")}
+              </div>
+            ` : `<div class="text-sm font-semibold text-emerald-600 py-4 text-center">🎉 All active Semester VI topics completed! Amazing work!</div>`}
+          </div>
+
+          <div class="theme-card p-5 lg:col-span-5">
+            <div class="flex items-center justify-between mb-3">
+              <h2 class="text-sm font-extrabold m-0">🕒 Past Completed Works</h2>
+              <button onclick="goView('progress')" class="text-xs font-semibold hover:underline cursor-pointer" style="color:var(--accent)">View All →</button>
+            </div>
+            ${u.history.length ? `
+              <div class="space-y-2 max-h-64 overflow-y-auto pr-1">
+                ${u.history.slice(0, 6).map(h => `
+                  <div class="flex items-start justify-between gap-2 p-2.5 rounded-lg border" style="border-color:var(--border);background:var(--surface-2)">
+                    <div class="min-w-0">
+                      <div class="text-xs font-semibold truncate">${escapeHtml(h.title)}</div>
+                      <div class="text-[10.5px]" style="color:var(--text-soft)">${h.courseCode} • ${h.label}</div>
+                    </div>
+                    <span class="text-[10px] shrink-0 whitespace-nowrap" style="color:var(--text-soft)">${fmtTime(h.ts)}</span>
+                  </div>
+                `).join("")}
+              </div>
+            ` : `<div class="text-xs py-6 text-center" style="color:var(--text-soft)">No completed topics yet. Check off any topic to log it here with timestamp & +10 XP!</div>`}
+          </div>
+        </section>
+
+        <!-- Elective Picker -->
+        <section class="theme-card p-5 mb-6">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+            <h2 class="text-sm font-extrabold m-0">🎯 My Semester VI Electives Picker</h2>
+            <button onclick="toggleOnlyMySem()" class="px-3 py-1.5 rounded-lg text-xs font-bold border cursor-pointer" style="background:var(--accent-bg);border-color:var(--accent-border);color:var(--accent)">
+              ${u.onlyMySem ? "✓ Showing My 9 Courses" : "Showing All Options (Filter Mine)"}
+            </button>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+            <div>
+              <label class="block text-[11px] font-bold uppercase mb-1" style="color:var(--text-soft)">Elective II (PEC361COM)</label>
+              <select onchange="setElective('e2', this.value)" class="w-full px-3 py-2 rounded-xl border text-sm" style="border-color:var(--border);background:var(--surface-2);color:var(--text)">
+                ${CURRICULUM.filter(c => c.group === "pec2").map(c => `<option value="${c.id}" ${u.elective2 === c.id ? "selected" : ""}>${c.code} — ${c.name}</option>`).join("")}
+              </select>
+            </div>
+            <div>
+              <label class="block text-[11px] font-bold uppercase mb-1" style="color:var(--text-soft)">Elective III + Matching Lab (PEC362 / 363)</label>
+              <select onchange="setElective('e3', this.value)" class="w-full px-3 py-2 rounded-xl border text-sm" style="border-color:var(--border);background:var(--surface-2);color:var(--text)">
+                ${CURRICULUM.filter(c => c.group === "pec3").map(c => `<option value="${c.id}" ${u.elective3 === c.id ? "selected" : ""}>${c.code} — ${c.name}</option>`).join("")}
+              </select>
+            </div>
+          </div>
+        </section>
+
+        <!-- Course Grid -->
+        <h2 class="text-base font-extrabold mb-3">${u.onlyMySem ? "My Active Courses (9)" : "All Semester VI Courses & Electives"}</h2>
+        <section class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3.5">
+          ${visible.map(c => {
+            const p = courseProgress(u, c);
+            return `
+              <div onclick="goView('${c.id}')" class="theme-card p-4 cursor-pointer hover:border-indigo-500 hover:-translate-y-0.5 transition flex flex-col gap-2">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="px-2 py-0.5 rounded-full text-[10.5px] font-bold" style="background:var(--accent-bg);color:var(--accent)">${c.code}</span>
+                  <span class="text-[11px] font-semibold" style="color:var(--text-soft)">${c.credits} Cr • ${c.marks}M</span>
+                </div>
+                <h3 class="text-sm font-bold m-0 leading-snug">${escapeHtml(c.name)}</h3>
+                <div class="text-[11.5px]" style="color:var(--text-soft)">${c.exam}</div>
+                <div class="mt-auto pt-2">
+                  <div class="flex justify-between text-[11px] font-semibold mb-1" style="color:var(--text-soft)">
+                    <span>${p.done}/${p.total} done</span><span>${p.pct}%</span>
+                  </div>
+                  <div class="w-full h-2 rounded-full overflow-hidden" style="background:var(--surface-2)">
+                    <div class="h-full rounded-full" style="width:${p.pct}%;background:linear-gradient(90deg,#4f46e5,#06b6d4)"></div>
+                  </div>
+                </div>
+              </div>
+            `;
+          }).join("")}
+        </section>
+      `;
+    }
+
+    function renderCourse(u, c) {
+      const p = courseProgress(u, c);
+      const tabs = [];
+      if (c.units && c.units.length) tabs.push({ id: "syllabus", label: `📚 Syllabus (${c.units.length} Units)` });
+      if (c.labs && c.labs.length) tabs.push({ id: "labs", label: `🧪 Practicals (${c.labs.length})` });
+      tabs.push({ id: "resources", label: "▶️ Playlists" });
+      if (!tabs.some(t => t.id === currentTab)) currentTab = tabs[0].id;
+
+      let body = "";
+      if (currentTab === "syllabus" && c.units) {
+        body = c.units.map(un => {
+          const doneCount = un.topics.filter((_, ti) => u.done[`${c.id}:u${un.num}:${ti}`]).length;
+          return `
+            <div class="theme-card mb-4 overflow-hidden">
+              <div class="px-4 py-3.5 border-b flex items-center justify-between gap-2" style="border-color:var(--border);background:var(--surface-2)">
+                <div>
+                  <div class="text-sm font-extrabold">Unit ${un.num}: ${escapeHtml(un.title)}</div>
+                  <div class="text-[11px]" style="color:var(--text-soft)">${un.hours} • ${doneCount}/${un.topics.length} completed</div>
+                </div>
+                <div class="flex items-center gap-1.5">
+                  <a href="${ytUrl(c.searchTag, un.title)}" target="_blank" rel="noopener" class="res-btn res-yt">Unit YT</a>
+                  <a href="${pptUrl(c.searchTag, un.title)}" target="_blank" rel="noopener" class="res-btn res-ppt">Unit PPT</a>
+                </div>
+              </div>
+              <div class="divide-y" style="border-color:var(--border)">
+                ${un.topics.map((t, ti) => {
+                  const key = `${c.id}:u${un.num}:${ti}`;
+                  const checked = !!u.done[key];
+                  return `
+                    <div class="px-4 py-3 flex flex-col sm:flex-row sm:items-center justify-between gap-2 hover:bg-slate-50/50 dark:hover:bg-slate-800/40">
+                      <label class="flex items-start gap-2.5 flex-1 min-w-0 cursor-pointer">
+                        <input type="checkbox" ${checked ? "checked" : ""} class="mt-0.5 w-4 h-4 accent-indigo-600 shrink-0 cursor-pointer"
+                          onchange="toggleItem('${key}','${escapeHtml(t).replace(/'/g,"\\'")}','${c.code}','Unit ${un.num}',{cid:'${c.id}',unum:${un.num}})" />
+                        <span class="text-xs sm:text-[13.5px] leading-snug ${checked ? "topic-done" : ""}">${escapeHtml(t)}</span>
+                      </label>
+                      <div class="flex items-center gap-1.5 pl-6 sm:pl-0 shrink-0">
+                        <a href="${ytUrl(c.searchTag, t)}" target="_blank" rel="noopener" class="res-btn res-yt">YT</a>
+                        <a href="${pptUrl(c.searchTag, t)}" target="_blank" rel="noopener" class="res-btn res-ppt">PPT</a>
+                        <a href="${slidesUrl(c.searchTag, t)}" target="_blank" rel="noopener" class="res-btn res-sl">Slides</a>
+                      </div>
+                    </div>
+                  `;
+                }).join("")}
+              </div>
+              ${un.caseStudy ? `
+                <div class="px-4 py-2.5 text-xs bg-amber-50 dark:bg-amber-950/30 border-t border-amber-200 dark:border-amber-800/40 text-amber-900 dark:text-amber-200 flex flex-wrap justify-between gap-2">
+                  <span><strong>Case Study (CCE Internal):</strong> ${escapeHtml(un.caseStudy)}</span>
+                  <a href="${pptUrl(c.searchTag, un.caseStudy)}" target="_blank" rel="noopener" class="res-btn res-ppt">Case PPT</a>
+                </div>
+              ` : ""}
+            </div>
+          `;
+        }).join("");
+      } else if (currentTab === "labs" && c.labs) {
+        body = `
+          <div class="theme-card divide-y" style="border-color:var(--border)">
+            ${c.labs.map((l, li) => {
+              const key = `${c.id}:l:${li}`;
+              const checked = !!u.done[key];
+              return `
+                <div class="px-4 py-3 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                  <label class="flex items-start gap-2.5 flex-1 min-w-0 cursor-pointer">
+                    <input type="checkbox" ${checked ? "checked" : ""} class="mt-0.5 w-4 h-4 accent-indigo-600 shrink-0 cursor-pointer"
+                      onchange="toggleItem('${key}','${escapeHtml(l.text).replace(/'/g,"\\'")}','${c.code}','Lab #${l.num}')" />
+                    <span class="text-xs sm:text-[13.5px] leading-snug ${checked ? "topic-done" : ""}">
+                      <strong>#${escapeHtml(l.num)}</strong>
+                      ${l.badge ? `<span class="ml-1 px-1.5 py-0.5 rounded text-[10px] font-bold bg-amber-100 text-amber-800">${escapeHtml(l.badge)}</span>` : ""}
+                      — ${escapeHtml(l.text)}
+                    </span>
+                  </label>
+                  <div class="flex items-center gap-1.5 pl-6 sm:pl-0 shrink-0">
+                    <a href="${ytUrl(c.searchTag, l.text)}" target="_blank" rel="noopener" class="res-btn res-yt">Demo YT</a>
+                    <a href="${pptUrl(c.searchTag, l.text)}" target="_blank" rel="noopener" class="res-btn res-ppt">PPT</a>
+                    <a href="${guideUrl(c.searchTag, l.text)}" target="_blank" rel="noopener" class="res-btn res-sl">Guide</a>
+                  </div>
+                </div>
+              `;
+            }).join("")}
+          </div>
+        `;
+      } else {
+        body = `
+          <div class="theme-card p-5">
+            <h3 class="text-sm font-extrabold m-0 mb-3">▶️ Verified YouTube Lecture Playlists</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              ${(c.playlists || []).map(pl => `
+                <div class="p-3.5 rounded-xl border flex flex-col justify-between gap-2" style="border-color:var(--border);background:var(--surface-2)">
+                  <div>
+                    <div class="text-sm font-bold">${escapeHtml(pl.title)}</div>
+                    <div class="text-xs" style="color:var(--text-soft)">${escapeHtml(pl.channel)}</div>
+                  </div>
+                  <a href="${pl.url}" target="_blank" rel="noopener" class="res-btn res-yt w-fit">▶ Open Playlist ↗</a>
+                </div>
+              `).join("")}
+            </div>
+          </div>
+        `;
+      }
+
+      return `
+        <div class="theme-card p-5 mb-4">
+          <div class="flex flex-wrap items-center gap-2 mb-2">
+            <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold" style="background:var(--accent-bg);color:var(--accent)">${c.code}</span>
+            <span class="text-xs font-semibold" style="color:var(--text-soft)">${c.category} • ${c.credits} Cr • ${c.exam}</span>
+          </div>
+          <h1 class="text-xl sm:text-2xl font-extrabold m-0 mb-3">${escapeHtml(c.name)}</h1>
+          <div class="flex justify-between text-xs font-semibold mb-1" style="color:var(--text-soft)">
+            <span>Course Progress</span><span>${p.done}/${p.total} (${p.pct}%)</span>
+          </div>
+          <div class="w-full h-2.5 rounded-full overflow-hidden" style="background:var(--surface-2)">
+            <div class="h-full rounded-full" style="width:${p.pct}%;background:linear-gradient(90deg,#4f46e5,#06b6d4)"></div>
+          </div>
+        </div>
+        <div class="flex flex-wrap gap-2 mb-4">
+          ${tabs.map(t => `<button onclick="currentTab='${t.id}';render();" class="px-3.5 py-2 rounded-xl text-xs font-bold cursor-pointer border ${currentTab === t.id ? "text-white border-transparent" : ""}" style="${currentTab === t.id ? "background:linear-gradient(135deg,#4f46e5,#06b6d4)" : "background:var(--surface);border-color:var(--border);color:var(--text-muted)"}">${t.label}</button>`).join("")}
+        </div>
+        ${body}
+      `;
+    }
+
+    function renderProgressPage(u) {
+      const ov = overallProgress(u);
+      const myCourses = CURRICULUM.filter(c => isMyCourse(u, c));
+      const filteredHistory = historyFilter === "all" ? u.history : u.history.filter(h => h.courseCode === historyFilter);
+      return `
+        <div class="theme-card p-5 mb-5">
+          <h1 class="text-xl font-extrabold m-0 mb-1">📊 Progress & Past Completed Works</h1>
+          <p class="text-xs m-0 mb-4" style="color:var(--text-soft)">Account: <strong>${escapeHtml(u.gmail)}</strong> • Overall: <strong>${ov.pct}%</strong> (${ov.done}/${ov.total})</p>
+          <div class="space-y-3">
+            ${myCourses.map(c => {
+              const p = courseProgress(u, c);
+              return `
+                <div>
+                  <div class="flex justify-between text-xs font-semibold mb-1">
+                    <span>${c.code} — ${escapeHtml(c.shortName)}</span>
+                    <span>${p.done}/${p.total} (${p.pct}%)</span>
+                  </div>
+                  <div class="w-full h-2.5 rounded-full overflow-hidden" style="background:var(--surface-2)">
+                    <div class="h-full rounded-full" style="width:${p.pct}%;background:linear-gradient(90deg,#4f46e5,#06b6d4)"></div>
+                  </div>
+                </div>
+              `;
+            }).join("")}
+          </div>
+        </div>
+
+        <div class="theme-card p-5">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+            <h2 class="text-sm font-extrabold m-0">🕒 Chronological Completed Works (${filteredHistory.length})</h2>
+            <select onchange="historyFilter=this.value;render();" class="px-2.5 py-1.5 rounded-lg border text-xs" style="border-color:var(--border);background:var(--surface-2);color:var(--text)">
+              <option value="all">All Subjects</option>
+              ${myCourses.map(c => `<option value="${c.code}" ${historyFilter === c.code ? "selected" : ""}>${c.code}</option>`).join("")}
+            </select>
+          </div>
+          ${filteredHistory.length ? `
+            <div class="divide-y" style="border-color:var(--border)">
+              ${filteredHistory.map(h => `
+                <div class="py-2.5 flex items-center justify-between gap-3">
+                  <div class="min-w-0">
+                    <div class="text-xs font-semibold truncate">${escapeHtml(h.title)}</div>
+                    <div class="text-[11px]" style="color:var(--text-soft)">${h.courseCode} • ${h.label} • ${fmtTime(h.ts)}</div>
+                  </div>
+                  <button onclick="toggleItem('${h.key}','${escapeHtml(h.title).replace(/'/g,"\\'")}','${h.courseCode}','${h.label}')" class="px-2.5 py-1 rounded-lg text-[11px] font-semibold border cursor-pointer shrink-0 hover:text-rose-600" style="border-color:var(--border);background:var(--surface-2)">Undo</button>
+                </div>
+              `).join("")}
+            </div>
+          ` : `<div class="text-xs py-6 text-center" style="color:var(--text-soft)">No completed entries match this filter yet.</div>`}
+        </div>
+      `;
+    }
+
+    function renderPlaylistsPage() {
+      return `
+        <div class="theme-card p-5">
+          <h1 class="text-xl font-extrabold m-0 mb-1">▶️ Curated Semester VI Playlists</h1>
+          <p class="text-xs m-0 mb-4" style="color:var(--text-soft)">Direct links to verified YouTube lecture playlists for every Semester VI course.</p>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+            ${CURRICULUM.map(c => `
+              <div class="p-3.5 rounded-xl border" style="border-color:var(--border);background:var(--surface-2)">
+                <div class="text-xs font-bold mb-1" style="color:var(--accent)">${c.code}</div>
+                <div class="text-sm font-extrabold mb-2">${escapeHtml(c.name)}</div>
+                <div class="flex flex-wrap gap-1.5">
+                  ${(c.playlists || []).map(pl => `<a href="${pl.url}" target="_blank" rel="noopener" class="res-btn res-yt">▶ ${escapeHtml(pl.channel)}</a>`).join("")}
+                  <a href="${pptUrl(c.name, 'SPPU notes')}" target="_blank" rel="noopener" class="res-btn res-ppt">📊 PPT</a>
+                </div>
+              </div>
+            `).join("")}
+          </div>
+        </div>
+      `;
+    }
+
+    function formatPomo(sec) {
+      const m = String(Math.floor(sec / 60)).padStart(2, "0");
+      const s = String(sec % 60).padStart(2, "0");
+      return `${m}:${s}`;
+    }
+
+    function setPomoMode(mins) {
+      pomoRunning = false;
+      clearInterval(pomoInterval);
+      pomoMode = mins;
+      pomoSeconds = mins * 60;
+      render();
+    }
+
+    function togglePomo() {
+      if (pomoRunning) {
+        pomoRunning = false;
+        clearInterval(pomoInterval);
+        render();
+        return;
+      }
+      pomoRunning = true;
+      pomoInterval = setInterval(() => {
+        pomoSeconds--;
+        const disp = document.getElementById("pomoDisplay");
+        if (disp) disp.textContent = formatPomo(pomoSeconds);
+        if (pomoSeconds <= 0) {
+          clearInterval(pomoInterval);
+          pomoRunning = false;
+          playChime();
+          const u = getUser();
+          if (u) {
+            u.xp = (u.xp || 0) + 15;
+            updateStreak(u);
+            saveAccounts();
+          }
+          launchConfetti();
+          showToast("Focus session complete! +15 XP earned!", "success");
+          pomoSeconds = pomoMode * 60;
+          render();
+        }
+      }, 1000);
+      render();
+    }
+
+    function copySyncCode() {
+      const u = getUser();
+      if (!u) return;
+      const code = btoa(unescape(encodeURIComponent(JSON.stringify(u))));
+      const ta = document.createElement("textarea");
+      ta.value = code;
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand("copy");
+      ta.remove();
+      showToast("Sync Code copied! Paste it on any device to restore.", "success");
+    }
+
+    function restoreSyncCode() {
+      const inp = document.getElementById("syncRestoreInput");
+      if (!inp || !inp.value.trim()) return showToast("Paste a valid Sync Code first.", "error");
+      try {
+        const data = JSON.parse(decodeURIComponent(escape(atob(inp.value.trim()))));
+        if (!data || !data.done) throw new Error("Invalid");
+        const u = getUser();
+        u.done = data.done || {};
+        u.history = data.history || [];
+        u.xp = data.xp || u.xp;
+        u.notes = data.notes || u.notes;
+        u.elective2 = data.elective2 || u.elective2;
+        u.elective3 = data.elective3 || u.elective3;
+        saveAccounts();
+        showToast("Progress restored from Sync Code!", "success");
+        render();
+      } catch (e) {
+        showToast("Invalid Sync Code format.", "error");
+      }
+    }
+
+    function emailBackup(u) {
+      const ov = overallProgress(u);
+      const body = `studywithAB Progress Backup\nStudent: ${u.name}\nGmail: ${u.gmail}\nSyllabus Completed: ${ov.pct}% (${ov.done}/${ov.total})\nXP: ${u.xp || 0} | Streak: ${u.streak || 1} day(s)\n\nRecent Completed:\n` +
+        u.history.slice(0, 10).map(h => `- ${h.courseCode} ${h.label}: ${h.title}`).join("\n");
+      return `mailto:${encodeURIComponent(u.gmail)}?subject=${encodeURIComponent("studywithAB Sem VI Progress Backup (" + ov.pct + "%)")}&body=${encodeURIComponent(body)}`;
+    }
+
+    function calcSGPA() {
+      const ins = document.querySelectorAll(".sgpa-in");
+      let w = 0, crSum = 0;
+      ins.forEach(el => {
+        const cr = Number(el.dataset.cr), mx = Number(el.dataset.max);
+        let v = Math.max(0, Math.min(mx, Number(el.value) || 0));
+        const pct = (v / mx) * 100;
+        let gp = 0;
+        if (pct >= 80) gp = 10; else if (pct >= 70) gp = 9; else if (pct >= 60) gp = 8;
+        else if (pct >= 55) gp = 7; else if (pct >= 50) gp = 6; else if (pct >= 45) gp = 5; else if (pct >= 40) gp = 4;
+        w += gp * cr; crSum += cr;
+      });
+      const out = document.getElementById("sgpaRes");
+      if (out) out.textContent = crSum ? (w / crSum).toFixed(2) : "0.00";
+    }
+
+    function renderToolsPage(u) {
+      const rows = [
+        ["ML (PCC351COM)", 4, 100, 74], ["SE (PCC352COM)", 3, 100, 76],
+        ["ML Lab (PCC353COM)", 2, 75, 63], ["SE Lab (PCC354COM)", 1, 50, 42],
+        ["Elective II (PEC361)", 3, 100, 75], ["Elective III (PEC362)", 3, 100, 74],
+        ["Elective III Lab", 2, 75, 64], ["Green Comp (MDM371)", 3, 50, 43], ["Solar (VSE372)", 1, 50, 44]
+      ];
+      return `
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 mb-4">
+          <!-- Pomodoro Timer -->
+          <div class="theme-card p-5 flex flex-col items-center text-center">
+            <h2 class="text-sm font-extrabold m-0 mb-3 self-start">⏱️ Pomodoro Focus Timer (+15 XP)</h2>
+            <div class="flex gap-2 mb-4">
+              ${[25, 15, 5].map(m => `<button onclick="setPomoMode(${m})" class="px-3 py-1 rounded-lg text-xs font-bold border cursor-pointer ${pomoMode === m ? "bg-indigo-600 text-white border-transparent" : ""}" style="${pomoMode !== m ? "border-color:var(--border);background:var(--surface-2)" : ""}">${m}m</button>`).join("")}
+            </div>
+            <div id="pomoDisplay" class="text-5xl font-black tracking-tight my-2" style="color:var(--accent)">${formatPomo(pomoSeconds)}</div>
+            <button onclick="togglePomo()" class="mt-3 px-6 py-2.5 rounded-xl text-sm font-bold text-white cursor-pointer shadow-md" style="background:linear-gradient(135deg,#4f46e5,#06b6d4)">
+              ${pomoRunning ? "Pause Timer" : "Start Focus Session"}
+            </button>
+          </div>
+
+          <!-- Gmail Backup & Sync Code -->
+          <div class="theme-card p-5 space-y-3">
+            <h2 class="text-sm font-extrabold m-0">☁️ Sync Code & Gmail Backup</h2>
+            <p class="text-xs m-0" style="color:var(--text-soft)">Move your completed works and XP to any browser or email yourself a snapshot.</p>
+            <div class="flex flex-wrap gap-2">
+              <button onclick="copySyncCode()" class="px-3 py-2 rounded-lg text-xs font-bold border cursor-pointer" style="border-color:var(--accent-border);background:var(--accent-bg);color:var(--accent)">📋 Copy Sync Code</button>
+              <a href="${emailBackup(u)}" class="px-3 py-2 rounded-lg text-xs font-bold text-white bg-indigo-600 hover:bg-indigo-700">✉️ Email Backup to Gmail</a>
+            </div>
+            <div class="flex gap-2 pt-1">
+              <input id="syncRestoreInput" type="text" placeholder="Paste Sync Code here..." class="flex-1 px-3 py-2 rounded-lg border text-xs outline-none" style="border-color:var(--border);background:var(--surface-2);color:var(--text)" />
+              <button onclick="restoreSyncCode()" class="px-3 py-2 rounded-lg text-xs font-bold border cursor-pointer" style="border-color:var(--border);background:var(--surface-2)">Restore</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- SGPA Estimator -->
+        <div class="theme-card p-5 mb-4">
+          <div class="flex items-center justify-between mb-3">
+            <h2 class="text-sm font-extrabold m-0">🧮 SPPU 22-Credit SGPA Estimator</h2>
+            <div class="text-sm font-bold">Est. SGPA: <span id="sgpaRes" class="text-xl font-black ml-1" style="color:var(--accent)">—</span></div>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2.5">
+            ${rows.map(r => `
+              <div class="p-2.5 rounded-xl border flex items-center justify-between gap-2 text-xs" style="border-color:var(--border);background:var(--surface-2)">
+                <div class="min-w-0 truncate"><strong>${r[0]}</strong> <span style="color:var(--text-soft)">(${r[1]}Cr)</span></div>
+                <input type="number" min="0" max="${r[2]}" value="${r[3]}" data-cr="${r[1]}" data-max="${r[2]}" oninput="calcSGPA()" class="sgpa-in w-14 px-1.5 py-1 rounded border text-center font-bold" style="border-color:var(--border);background:var(--surface);color:var(--text)" />
+              </div>
+            `).join("")}
+          </div>
+        </div>
+
+        <!-- Scratchpad Notes -->
+        <div class="theme-card p-5">
+          <h2 class="text-sm font-extrabold m-0 mb-2">📝 Personal Study Notes (Auto-Saved)</h2>
+          <textarea rows="4" oninput="getUser().notes=this.value;saveAccounts();" placeholder="Save formulas, viva questions, exam reminders..." class="w-full p-3 rounded-xl border text-sm outline-none focus:border-indigo-500" style="border-color:var(--border);background:var(--surface-2);color:var(--text)">${escapeHtml(u.notes || "")}</textarea>
+        </div>
+      `;
+    }
+
+    function renderSearchDropdown(q) {
+      const box = document.getElementById("globalSearchResults");
+      if (!box) return;
+      q = q.trim().toLowerCase();
+      if (!q) { box.classList.add("hidden"); return; }
+      const hits = [];
+      CURRICULUM.forEach(c => {
+        if ((c.code + " " + c.name).toLowerCase().includes(q)) hits.push({ title: `${c.code}: ${c.name}`, meta: c.category, id: c.id, tab: c.kind === "lab" ? "labs" : "syllabus" });
+        (c.units || []).forEach(un => {
+          un.topics.forEach(t => { if (t.toLowerCase().includes(q)) hits.push({ title: t, meta: `${c.shortName} • Unit ${un.num}`, id: c.id, tab: "syllabus" }); });
+        });
+        (c.labs || []).forEach(l => { if (l.text.toLowerCase().includes(q)) hits.push({ title: `Lab #${l.num}: ${l.text}`, meta: c.shortName, id: c.id, tab: "labs" }); });
+      });
+      box.innerHTML = hits.length
+        ? hits.slice(0, 10).map(h => `<div onclick="goView('${h.id}','${h.tab}')" class="px-3.5 py-2.5 border-b cursor-pointer hover:bg-slate-100 dark:hover:bg-slate-800" style="border-color:var(--border)"><div class="text-xs font-bold">${escapeHtml(h.title)}</div><div class="text-[10.5px]" style="color:var(--text-soft)">${escapeHtml(h.meta)}</div></div>`).join("")
+        : `<div class="px-3.5 py-3 text-xs" style="color:var(--text-soft)">No Semester VI matches found.</div>`;
+      box.classList.remove("hidden");
+    }
+
+    function renderAppShell(u) {
+      const ov = overallProgress(u);
+      let mainHtml = "";
+      if (currentView === "home") mainHtml = renderHome(u);
+      else if (currentView === "progress") mainHtml = renderProgressPage(u);
+      else if (currentView === "playlists") mainHtml = renderPlaylistsPage();
+      else if (currentView === "tools") mainHtml = renderToolsPage(u);
+      else {
+        const c = CURRICULUM.find(x => x.id === currentView);
+        mainHtml = c ? renderCourse(u, c) : renderHome(u);
+      }
+
+      return `
+        <!-- Sticky Top Header -->
+        <header class="no-print sticky top-0 z-40 h-16 px-4 border-b flex items-center gap-3 backdrop-blur" style="background:var(--surface);border-color:var(--border)">
+          <button onclick="mobileMenuOpen=!mobileMenuOpen;render();" class="lg:hidden p-2 rounded-lg border text-base cursor-pointer" style="border-color:var(--border);background:var(--surface-2)">☰</button>
+          <div onclick="goView('home')" class="flex items-center gap-2.5 cursor-pointer shrink-0">
+            ${getLogoSVG(34)}
+            <div class="hidden sm:block leading-tight">
+              ${getBrandWordmark("text-base", false)}
+              <div class="text-[10px] font-semibold" style="color:var(--text-soft)">SPPU TE Sem VI</div>
+            </div>
+          </div>
+          <div class="flex-1 max-w-md mx-auto relative">
+            <input type="text" oninput="renderSearchDropdown(this.value)" placeholder="Search topics, units, labs..." class="w-full px-3.5 py-2 rounded-xl border text-xs sm:text-sm outline-none focus:border-indigo-500" style="border-color:var(--border);background:var(--surface-2);color:var(--text)" />
+            <div id="globalSearchResults" class="hidden absolute top-11 left-0 right-0 rounded-xl border shadow-xl max-h-72 overflow-y-auto z-50" style="background:var(--surface);border-color:var(--border)"></div>
+          </div>
+          <div class="flex items-center gap-2 shrink-0">
+            <button onclick="toggleTheme()" class="p-2 rounded-lg border text-sm cursor-pointer" style="border-color:var(--border);background:var(--surface-2)" title="Toggle Light/Dark">${currentTheme === "dark" ? "☀️" : "🌙"}</button>
+            <button onclick="askConfirm('Log out?','Your progress is safely saved under ${escapeHtml(u.gmail)}.',logoutUser)" class="px-2.5 py-2 rounded-lg border text-xs font-bold cursor-pointer hover:text-rose-600" style="border-color:var(--border);background:var(--surface-2)">Logout</button>
+          </div>
+        </header>
+
+        <div class="flex min-h-[calc(100vh-4rem)]">
+          <!-- Mobile Backdrop -->
+          ${mobileMenuOpen ? `<div onclick="mobileMenuOpen=false;render();" class="fixed inset-0 top-16 bg-slate-900/50 z-30 lg:hidden"></div>` : ""}
+
+          <!-- Sidebar / Mobile Drawer -->
+          <aside class="no-print sidebar-drawer fixed lg:sticky top-16 left-0 z-40 w-64 h-[calc(100vh-4rem)] overflow-y-auto border-r p-3 ${mobileMenuOpen ? "translate-x-0" : "-translate-x-full lg:translate-x-0"}" style="background:var(--surface);border-color:var(--border)">
+            <div class="p-3 rounded-xl mb-3 border" style="background:var(--accent-bg);border-color:var(--accent-border)">
+              <div class="flex items-center gap-2.5 mb-2">
+                ${getLogoSVG(28)}
+                <div class="min-w-0">
+                  <div class="text-xs font-extrabold truncate">${escapeHtml(u.name)}</div>
+                  <div class="text-[10px] truncate" style="color:var(--text-soft)">${escapeHtml(u.gmail)}</div>
+                </div>
+              </div>
+              <div class="flex justify-between text-[10.5px] font-bold mb-1"><span>Sem VI Progress</span><span>${ov.pct}%</span></div>
+              <div class="w-full h-1.5 rounded-full bg-white/60 overflow-hidden"><div class="h-full rounded-full" style="width:${ov.pct}%;background:linear-gradient(90deg,#4f46e5,#06b6d4)"></div></div>
+            </div>
+
+            <nav class="space-y-1 text-xs font-semibold">
+              ${[
+                { id: "home", icon: "🏠", label: "Dashboard" },
+                { id: "progress", icon: "📊", label: "Progress & Past Works" },
+                { id: "playlists", icon: "▶️", label: "All Playlists" },
+                { id: "tools", icon: "🛠️", label: "Pomodoro & SGPA" }
+              ].map(n => `
+                <button onclick="goView('${n.id}')" class="w-full px-3 py-2 rounded-lg flex items-center gap-2 cursor-pointer text-left ${currentView === n.id ? "text-white font-bold" : "hover:bg-slate-100 dark:hover:bg-slate-800"}" style="${currentView === n.id ? "background:linear-gradient(135deg,#4f46e5,#06b6d4)" : "color:var(--text-muted)"}">
+                  <span>${n.icon}</span><span>${n.label}</span>
+                </button>
+              `).join("")}
+
+              <div class="text-[10px] font-bold uppercase tracking-wider px-3 pt-4 pb-1" style="color:var(--text-soft)">My Active Courses</div>
+              ${CURRICULUM.filter(c => isMyCourse(u, c)).map(c => {
+                const cp = courseProgress(u, c);
+                return `
+                  <button onclick="goView('${c.id}')" class="w-full px-3 py-2 rounded-lg flex items-center justify-between gap-1 cursor-pointer text-left ${currentView === c.id ? "font-bold" : "hover:bg-slate-100 dark:hover:bg-slate-800"}" style="${currentView === c.id ? "background:var(--accent-bg);color:var(--accent)" : "color:var(--text-muted)"}">
+                    <span class="truncate">${c.kind === "lab" ? "🧪" : "📘"} ${escapeHtml(c.shortName)}</span>
+                    <span class="text-[10px] opacity-75 shrink-0">${cp.pct}%</span>
+                  </button>
+                `;
+              }).join("")}
+            </nav>
+          </aside>
+
+          <!-- Main Content -->
+          <main class="flex-1 min-w-0 p-4 sm:p-6 max-w-5xl mx-auto w-full flex flex-col">
+            <div class="flex-1">${mainHtml}</div>
+            <footer class="mt-10 pt-4 border-t flex flex-wrap items-center justify-between gap-2 text-xs" style="border-color:var(--border);color:var(--text-soft)">
+              <div class="flex items-center gap-2">${getLogoSVG(22)} ${getBrandWordmark("text-sm", false)}</div>
+              <div>SPPU TE Computer Engineering — Semester VI Only (2024 Pattern, AY 2026–27)</div>
+            </footer>
+          </main>
+        </div>
+      `;
+    }
+
+    function render() {
+      applyTheme();
+      const root = document.getElementById("appRoot");
+      const u = getUser();
+      root.innerHTML = u ? renderAppShell(u) : renderLogin();
+      if (u && currentView === "tools") calcSGPA();
+    }
+
+    document.addEventListener("click", e => {
+      const box = document.getElementById("globalSearchResults");
+      if (box && !e.target.closest("#globalSearchResults") && e.target.tagName !== "INPUT") box.classList.add("hidden");
+    });
+
+    render();
+  </script>
+</body>
+</html>
